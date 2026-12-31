@@ -7,7 +7,8 @@
 - [x] `./gradlew testDebugUnitTest lintDebug bundleRelease` → `app/build/outputs/bundle/release/app-release.aab`
 - [x] R8 켬
 - [x] 에뮬레이터(API 36) 릴리스 APK: 영상 고르기, 공유로 가져오기, 배경 적용, 주소 검색, 조건 저장, 읽을 수 없는 파일 안내
-- [ ] 실기기에서 릴리스 빌드 확인: 잠금화면, 장소 조건, 큰 영상, 재부팅
+- [x] 갤럭시 S23(안드로이드 17) 릴리스 APK (2026-12-31): 120MB 4K 영상, 배경화면과 잠금화면 재생, 장소 조건 전환, 앱을 닫은 뒤 위치 확인
+- [ ] 실기기에서 재부팅 뒤 재생 확인
 
 ## Play Console
 - [ ] 처리방침 페이지 배포 (`docs/privacy-policy.md`)
