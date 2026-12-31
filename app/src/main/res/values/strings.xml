@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">링크월</string>
     <string name="share_target_label">배경화면으로 만들기</string>
-    <string name="wallpaper_description">공유한 영상을 배경화면과 잠금화면에 재생합니다.</string>
+    <string name="wallpaper_description">고른 영상을 배경화면과 잠금화면에 재생합니다.</string>
 
     <string name="tab_screens">화면</string>
     <string name="tab_videos">영상</string>
@@ -17,27 +17,19 @@
     <string name="screens_inactive">다른 배경화면이 나오는 중</string>
     <string name="screens_inactive_note">링크월을 다시 켜면 위 모습대로 나와요.</string>
     <string name="screens_reactivate">링크월 다시 켜기</string>
-    <string name="screens_guide">틱톡, 유튜브, 인스타그램에서 공유를 누르고 링크월을 고르면 그 영상을 배경화면과 잠금화면으로 쓸 수 있어요.</string>
+    <string name="screens_guide">휴대폰에 있는 영상을 고르면 배경화면과 잠금화면으로 쓸 수 있어요. 갤러리에서 공유를 누르고 링크월을 골라도 됩니다.</string>
     <string name="screens_rules_note">지금 나오는 화면이에요. 시간과 장소가 맞으면 조건에 정한 영상으로 바뀌어요.</string>
 
-    <string name="link_label">영상 링크 붙여 넣기</string>
-    <string name="link_download">가져오기</string>
+    <string name="video_pick">휴대폰에서 영상 고르기</string>
+    <string name="video_label">영상</string>
     <string name="empty_title">아직 가져온 영상이 없어요</string>
-    <string name="empty_body">틱톡, 유튜브, 인스타그램에서 공유를 누르고 링크월을 고르세요. 링크를 위에 붙여 넣어도 됩니다.</string>
+    <string name="empty_body">위 버튼으로 휴대폰에 있는 영상을 고르세요. 갤러리에서 공유를 누르고 링크월을 골라도 됩니다.</string>
 
-    <string name="status_preparing">영상을 찾는 중</string>
-    <string name="status_downloading">가져오는 중 %1$d%%</string>
-    <string name="status_updating">영상을 찾지 못해 추출 기능을 업데이트하는 중</string>
+    <string name="status_importing">영상을 가져오는 중</string>
 
-    <string name="error_unsupported_link">틱톡, 유튜브, 인스타그램 영상 링크만 가져올 수 있어요.</string>
-    <string name="error_not_allowed">10분이 넘는 영상과 라이브 방송은 가져올 수 없어요.</string>
-    <string name="error_busy">다른 영상을 가져오는 중이에요. 끝나면 다시 공유해 주세요.</string>
-    <string name="error_failed">영상을 가져오지 못했어요. 공개된 영상인지, 인터넷이 연결되어 있는지 확인해 주세요.</string>
+    <string name="error_busy">다른 영상을 가져오는 중이에요. 끝나면 다시 시도해 주세요.</string>
+    <string name="error_import_failed">영상을 가져오지 못했어요. 영상 파일인지, 저장 공간이 남아 있는지 확인해 주세요.</string>
     <string name="error_no_live_wallpaper">이 기기에서는 라이브 배경화면을 열 수 없어요.</string>
-
-    <string name="site_tiktok">틱톡</string>
-    <string name="site_youtube">유튜브</string>
-    <string name="site_instagram">인스타그램</string>
 
     <string name="apply_title">어디에 쓸까요?</string>
     <string name="apply_both">배경화면과 잠금화면</string>

@@ -31,7 +31,6 @@ import coil3.request.ImageRequest
 import coil3.video.videoFrameMillis
 import coil3.video.videoFrameOption
 import dev.linkwall.R
-import dev.linkwall.link.VideoSite
 import dev.linkwall.video.SavedVideo
 
 /** 검은 화면으로 시작하는 영상이 많아 첫 프레임 대신 조금 뒤 장면을 보여 준다. */
@@ -52,20 +51,11 @@ fun Thumbnail(video: SavedVideo, modifier: Modifier = Modifier) {
             .videoFrameMillis(THUMBNAIL_POSITION_MS)
             .videoFrameOption(MediaMetadataRetriever.OPTION_CLOSEST)
             .build(),
-        contentDescription = siteName(video.site),
+        contentDescription = stringResource(R.string.video_label),
         contentScale = ContentScale.Crop,
         modifier = modifier.background(MaterialTheme.colorScheme.surfaceVariant),
     )
 }
-
-@Composable
-fun siteName(site: VideoSite): String = stringResource(
-    when (site) {
-        VideoSite.TIKTOK -> R.string.site_tiktok
-        VideoSite.YOUTUBE -> R.string.site_youtube
-        VideoSite.INSTAGRAM -> R.string.site_instagram
-    },
-)
 
 @Composable
 fun PageTitle(text: String) {

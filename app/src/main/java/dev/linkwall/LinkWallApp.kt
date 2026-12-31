@@ -8,7 +8,7 @@ import coil3.video.VideoFrameDecoder
 import dev.linkwall.condition.LocationReader
 import dev.linkwall.condition.RuleStore
 import dev.linkwall.condition.VideoChooser
-import dev.linkwall.video.VideoDownloader
+import dev.linkwall.video.VideoImporter
 import dev.linkwall.video.VideoLibrary
 import dev.linkwall.wallpaper.DefaultWallpaper
 import dev.linkwall.wallpaper.SlotStore
@@ -18,7 +18,7 @@ import java.io.File
 class LinkWallApp : Application(), SingletonImageLoader.Factory {
     val videoLibrary by lazy { VideoLibrary(File(filesDir, VIDEO_DIRECTORY)) }
     val slotStore by lazy { SlotStore(this) }
-    val videoDownloader by lazy { VideoDownloader(this, videoLibrary) }
+    val videoImporter by lazy { VideoImporter(this, videoLibrary) }
     val ruleStore by lazy { RuleStore(this) }
     val locationReader by lazy { LocationReader(this) }
     val videoChooser by lazy { VideoChooser(ruleStore, slotStore, locationReader) }

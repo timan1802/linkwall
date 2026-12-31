@@ -1,13 +1,16 @@
 package dev.linkwall
 
 import android.content.ActivityNotFoundException
+import android.content.ContentResolver
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
+import androidx.core.content.IntentCompat
 import dev.linkwall.ui.LinkWallTheme
 import dev.linkwall.ui.MainScreen
 import dev.linkwall.ui.MainViewModel
@@ -32,7 +35,13 @@ class MainActivity : ComponentActivity() {
 
     private fun handleShare(intent: Intent) {
         if (intent.action != Intent.ACTION_SEND) return
-        viewModel.fetchShared(intent.getStringExtra(Intent.EXTRA_TEXT).orEmpty())
+        val sharedVideo = IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+        // file 주소는 받지 않는다. 다른 앱이 이 앱의 내부 파일을 가리킬 수 있다.
+        if (sharedVideo?.scheme == ContentResolver.SCHEME_CONTENT) {
+            viewModel.importVideo(sharedVideo)
+        } else {
+            viewModel.showMessage(R.string.error_import_failed)
+        }
     }
 
     private fun openSystemConfirmation() {

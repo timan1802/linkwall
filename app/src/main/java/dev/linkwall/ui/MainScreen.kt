@@ -103,8 +103,8 @@ fun MainScreen(viewModel: MainViewModel, onOpenSystemConfirmation: () -> Unit) {
                         MainTab.VIDEOS -> VideosTab(
                             videos = videos,
                             slots = slots,
-                            progress = state.progress,
-                            onFetch = viewModel::fetch,
+                            isImporting = state.isImporting,
+                            onImport = viewModel::importVideo,
                             onSelect = viewModel::select,
                             modifier = tabModifier,
                         )

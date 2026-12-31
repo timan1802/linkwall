@@ -1,7 +1,18 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+}
+
+/**
+ * Play 업로드 키 정보. 프로젝트 루트의 keystore.properties(git 제외)에서 읽는다.
+ * 파일이 없으면 릴리스는 서명 없이 빌드된다.
+ */
+val keystorePropertiesFile: File = rootProject.file("keystore.properties")
+val keystoreProperties = Properties().apply {
+    if (keystorePropertiesFile.exists()) keystorePropertiesFile.reader(Charsets.UTF_8).use { load(it) }
 }
 
 android {
@@ -9,25 +20,30 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.linkwall"
+        applicationId = "uk.hellotoday.linkwall"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
     }
 
-    // yt-dlp 실행 환경(Python)이 ABI 마다 들어 있어, APK 를 나눠 크기를 줄인다.
-    splits {
-        abi {
-            isEnable = true
-            reset()
-            include("arm64-v8a", "armeabi-v7a", "x86_64")
-            isUniversalApk = false
+    signingConfigs {
+        if (keystorePropertiesFile.exists()) {
+            create("upload") {
+                storeFile = rootProject.file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+            }
         }
     }
-    packaging {
-        // youtubedl-android 는 .so 로 포장된 실행 파일을 설치 폴더에서 직접 실행하므로 압축이 풀려 있어야 한다.
-        jniLibs.useLegacyPackaging = true
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.findByName("upload")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
@@ -54,7 +70,6 @@ dependencies {
     implementation(libs.coil.compose)
     implementation(libs.coil.video)
     implementation(libs.media3.exoplayer)
-    implementation(libs.youtubedl.library)
 
     testImplementation(libs.junit)
     testImplementation(libs.json)

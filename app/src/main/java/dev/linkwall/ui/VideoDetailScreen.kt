@@ -58,7 +58,7 @@ fun VideoDetailScreen(
     var isConfirmingDelete by rememberSaveable { mutableStateOf(false) }
     BackHandler(onBack = actions.back)
     Column(modifier) {
-        DetailTopBar(siteName(video.site), onBack = actions.back) {
+        DetailTopBar(stringResource(R.string.video_label), onBack = actions.back) {
             IconButton(onClick = { isConfirmingDelete = true }) {
                 Icon(painterResource(R.drawable.ic_delete), stringResource(R.string.delete_video))
             }

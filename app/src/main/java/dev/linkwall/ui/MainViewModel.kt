@@ -1,6 +1,7 @@
 package dev.linkwall.ui
 
 import android.app.Application
+import android.net.Uri
 import androidx.annotation.StringRes
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -9,9 +10,6 @@ import dev.linkwall.R
 import dev.linkwall.condition.GeoPoint
 import dev.linkwall.condition.Place
 import dev.linkwall.condition.PlayRule
-import dev.linkwall.link.SharedLink
-import dev.linkwall.video.DownloadProgress
-import dev.linkwall.video.DownloadResult
 import dev.linkwall.video.SavedVideo
 import dev.linkwall.wallpaper.ApplyTarget
 import dev.linkwall.wallpaper.WallpaperSlot
@@ -27,7 +25,7 @@ data class DeletedRule(val rule: PlayRule, val position: Int)
 
 data class MainUiState(
     val tab: MainTab = MainTab.SCREENS,
-    val progress: DownloadProgress? = null,
+    val isImporting: Boolean = false,
     val selected: SavedVideo? = null,
     val editingRule: RuleDraft? = null,
     @param:StringRes val message: Int? = null,
@@ -43,31 +41,16 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     val slots = app.slotStore.slots
     val rules = app.ruleStore.rules
 
-    fun fetchShared(sharedText: String) {
-        if (!fetch(sharedText)) showMessage(R.string.error_unsupported_link)
-    }
-
-    /** 지원하는 영상 링크가 없으면 아무것도 하지 않고 false. */
-    fun fetch(text: String): Boolean {
-        val link = SharedLink.findIn(text) ?: return false
-        if (_state.value.progress != null) showMessage(R.string.error_busy) else download(link)
-        return true
-    }
-
-    private fun download(link: SharedLink) {
-        _state.update {
-            it.copy(tab = MainTab.VIDEOS, progress = DownloadProgress.Preparing, selected = null, editingRule = null)
+    fun importVideo(source: Uri) {
+        if (_state.value.isImporting) {
+            showMessage(R.string.error_busy)
+            return
         }
+        _state.update { it.copy(tab = MainTab.VIDEOS, isImporting = true, selected = null, editingRule = null) }
         viewModelScope.launch {
-            val result = app.videoDownloader.download(link) { progress ->
-                _state.update { it.copy(progress = progress) }
-            }
-            _state.update { it.copy(progress = null) }
-            when (result) {
-                is DownloadResult.Success -> select(SavedVideo(result.file, link.site))
-                DownloadResult.NotAllowed -> showMessage(R.string.error_not_allowed)
-                DownloadResult.Failed -> showMessage(R.string.error_failed)
-            }
+            val imported = app.videoImporter.import(source)
+            _state.update { it.copy(isImporting = false) }
+            if (imported != null) select(imported) else showMessage(R.string.error_import_failed)
         }
     }
 
