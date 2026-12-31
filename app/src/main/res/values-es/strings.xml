@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkWallpaper</string>
+    <string name="share_target_label">Usar como fondo</string>
+    <string name="wallpaper_description">Reproduce el video que elijas en la pantalla de inicio y la de bloqueo.</string>
+
+    <string name="tab_screens">Pantallas</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_rules">Reglas</string>
+    <string name="back">Atrás</string>
+
+    <string name="screens_choose_video">Elegir un video</string>
+    <string name="screens_empty">Vacío</string>
+    <string name="screens_default">Fondo predeterminado del teléfono</string>
+    <string name="screens_usual">Video habitual</string>
+    <string name="screens_from_rule">Por una regla</string>
+    <string name="screens_inactive">Se muestra otro fondo</string>
+    <string name="screens_inactive_note">Vuelve a activar LinkWallpaper para ver las pantallas de arriba.</string>
+    <string name="screens_reactivate">Volver a activar LinkWallpaper</string>
+    <string name="screens_guide">Elige un video de tu teléfono para usarlo en la pantalla de inicio y la de bloqueo. También puedes tocar Compartir en la galería y elegir LinkWallpaper.</string>
+    <string name="screens_now_title">Ahora en pantalla</string>
+    <string name="screens_rule_on">Regla activa</string>
+    <string name="screens_rule_on_slot">Regla activa: %1$s</string>
+    <string name="screens_show_rule">Ver regla</string>
+    <string name="screens_usual_title">Pantallas habituales</string>
+    <string name="screens_usual_note">Se muestran cuando no se aplica ninguna regla.</string>
+    <string name="screens_change_usual">Cambiar el video habitual</string>
+
+    <string name="video_pick">Elegir un video del teléfono</string>
+    <string name="video_label">Video</string>
+    <string name="empty_title">Aún no hay videos</string>
+    <string name="empty_body">Toca el botón de arriba para elegir un video del teléfono. También puedes tocar Compartir en la galería y elegir LinkWallpaper.</string>
+
+    <string name="status_importing">Importando video</string>
+
+    <string name="error_busy">Se está importando otro video. Vuelve a intentarlo cuando termine.</string>
+    <string name="error_import_failed">No se pudo importar el video. Comprueba que sea un archivo de video y que haya espacio libre.</string>
+    <string name="error_no_live_wallpaper">Este dispositivo no puede abrir fondos animados.</string>
+
+    <string name="apply_title">¿Dónde quieres usarlo?</string>
+    <string name="apply_both">Inicio y bloqueo</string>
+    <string name="apply_home">Pantalla de inicio</string>
+    <string name="apply_lock">Pantalla de bloqueo</string>
+    <string name="apply_done">Aplicado</string>
+    <string name="apply_done_later">Guardado como video habitual. Las pantallas con una regla activa cambiarán cuando termine la regla.</string>
+    <string name="apply_in_use">En uso: %1$s</string>
+    <string name="stop_using">Volver al fondo predeterminado</string>
+    <string name="stop_using_done">Se restauró el fondo predeterminado del teléfono</string>
+    <string name="delete_video">Eliminar video</string>
+    <string name="delete_video_title">¿Eliminar este video?</string>
+    <string name="delete_video_body">Se eliminarán la copia guardada en esta app y las reglas que la usan.</string>
+    <string name="delete_confirm">Eliminar</string>
+    <string name="in_use_home">Inicio</string>
+    <string name="in_use_lock">Bloqueo</string>
+
+    <string name="apply_with_rule">Crear una regla de hora o lugar</string>
+
+    <string name="rules_title">Reglas de hora y lugar</string>
+    <string name="rules_empty_title">Aún no hay reglas</string>
+    <string name="rules_empty_body">Muestra un video distinto según la hora y el lugar, por ejemplo, solo en casa después del trabajo o solo los fines de semana por la mañana.</string>
+    <string name="rules_add">Crear regla</string>
+    <string name="rules_priority">Si varias reglas coinciden, se usa la que está más arriba en la lista.</string>
+    <string name="rule_saved">Regla guardada</string>
+    <string name="rule_saved_default">Regla guardada. Cuando no se aplique, verás el fondo predeterminado del teléfono.</string>
+    <string name="rule_saved_later">Regla guardada. Empezará a la hora que elegiste.</string>
+    <string name="rule_deleted">Regla eliminada</string>
+    <string name="rule_undo">Deshacer</string>
+    <string name="rule_delete">Eliminar regla</string>
+    <string name="rule_every_day">Todos los días</string>
+    <string name="rule_all_day">Todo el día</string>
+    <string name="rule_hours">%1$s – %2$s</string>
+    <string name="rule_hours_next_day">%1$s – %2$s del día siguiente</string>
+    <string name="rule_place_summary">%1$s, a menos de %2$d m</string>
+    <string name="rule_playing">En pantalla ahora</string>
+    <string name="rule_needs_permission">El permiso de ubicación está desactivado, así que esta regla no se aplica.</string>
+
+    <string name="editor_title">Regla de hora y lugar</string>
+    <string name="editor_explanation">Este video se reproduce solo cuando se cumplen todas las condiciones activadas. Si no, se muestra tu video habitual o, si no elegiste ninguno, el fondo predeterminado del teléfono.</string>
+    <string name="editor_video">Video</string>
+    <string name="editor_target">Pantalla</string>
+    <string name="editor_target_both">Ambas</string>
+    <string name="editor_needs_condition">Activa la hora o el lugar.</string>
+    <string name="editor_needs_day">Elige al menos un día.</string>
+    <string name="editor_time">Hora</string>
+    <string name="editor_start">Inicio</string>
+    <string name="editor_end">Fin</string>
+    <string name="editor_next_day">Empieza los días elegidos y sigue hasta el día siguiente.</string>
+    <string name="editor_place">Lugar</string>
+    <string name="editor_no_place">Elige un lugar.</string>
+    <string name="editor_chosen_place">Lugar elegido: %1$s</string>
+    <string name="editor_finding_place">Buscando el lugar</string>
+    <string name="editor_use_current_place">Usar mi ubicación actual</string>
+    <string name="editor_address">Dirección o nombre del lugar</string>
+    <string name="editor_search">Buscar</string>
+    <string name="editor_radius">A %1$d m</string>
+    <string name="editor_location_privacy">Tu ubicación solo se compara en este teléfono y se comprueba solo mientras la pantalla está visible.</string>
+    <string name="editor_save">Guardar</string>
+    <string name="editor_confirm">Aceptar</string>
+    <string name="editor_cancel">Cancelar</string>
+    <string name="place_saved_here">Ubicación guardada</string>
+
+    <string name="error_location_permission">Para usar reglas de lugar, permite la ubicación precisa.</string>
+    <string name="error_no_location">No se encontró tu ubicación. Comprueba que la ubicación esté activada.</string>
+    <string name="error_no_address">No se encontró esa dirección. Prueba con la dirección completa.</string>
+</resources>

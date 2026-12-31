@@ -49,6 +49,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
     }
+    androidResources {
+        // Android 13+ 의 앱별 언어 설정에 지원 언어를 올린다. 기본 언어는 res/resources.properties.
+        generateLocaleConfig = true
+    }
     buildFeatures {
         compose = true
     }

@@ -11,7 +11,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
@@ -78,24 +77,23 @@ private val DarkColors = darkColorScheme(
 
 private val WordKeepingLineBreak = LineBreak.Paragraph.copy(wordBreak = LineBreak.WordBreak.Phrase)
 
-/** 휴대폰 언어와 상관없이 한국어 규칙으로, 되도록 단어 사이에서 줄을 바꾼다. */
-private fun koreanStyle(size: TextUnit, lineHeight: TextUnit, weight: FontWeight = FontWeight.Normal) = TextStyle(
+/** 되도록 단어 사이에서 줄을 바꾼다. */
+private fun readableStyle(size: TextUnit, lineHeight: TextUnit, weight: FontWeight = FontWeight.Normal) = TextStyle(
     fontSize = size,
     lineHeight = lineHeight,
     fontWeight = weight,
     lineBreak = WordKeepingLineBreak,
-    localeList = LocaleList("ko-KR"),
 )
 
 /** 한글은 획이 빽빽해 제목은 굵게, 본문은 줄 간격을 넉넉하게 둔다. */
-private val KoreanTypography = Typography(
-    headlineMedium = koreanStyle(28.sp, 36.sp, FontWeight.Bold),
-    headlineSmall = koreanStyle(24.sp, 32.sp, FontWeight.Medium),
-    titleLarge = koreanStyle(20.sp, 28.sp, FontWeight.Bold),
-    titleMedium = koreanStyle(16.sp, 24.sp, FontWeight.Bold),
-    bodyLarge = koreanStyle(16.sp, 24.sp),
-    bodyMedium = koreanStyle(14.sp, 22.sp),
-    bodySmall = koreanStyle(13.sp, 20.sp),
+private val ReadableTypography = Typography(
+    headlineMedium = readableStyle(28.sp, 36.sp, FontWeight.Bold),
+    headlineSmall = readableStyle(24.sp, 32.sp, FontWeight.Medium),
+    titleLarge = readableStyle(20.sp, 28.sp, FontWeight.Bold),
+    titleMedium = readableStyle(16.sp, 24.sp, FontWeight.Bold),
+    bodyLarge = readableStyle(16.sp, 24.sp),
+    bodyMedium = readableStyle(14.sp, 22.sp),
+    bodySmall = readableStyle(13.sp, 20.sp),
 )
 
 private val AppShapes = Shapes(
@@ -109,7 +107,7 @@ private val AppShapes = Shapes(
 fun LinkWallTheme(content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = if (isSystemInDarkTheme()) DarkColors else LightColors,
-        typography = KoreanTypography,
+        typography = ReadableTypography,
         shapes = AppShapes,
         content = content,
     )

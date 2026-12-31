@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkWallpaper</string>
+    <string name="share_target_label">Jadikan wallpaper</string>
+    <string name="wallpaper_description">Memutar video pilihan Anda di layar utama dan layar kunci.</string>
+
+    <string name="tab_screens">Layar</string>
+    <string name="tab_videos">Video</string>
+    <string name="tab_rules">Aturan</string>
+    <string name="back">Kembali</string>
+
+    <string name="screens_choose_video">Pilih video</string>
+    <string name="screens_empty">Kosong</string>
+    <string name="screens_default">Wallpaper bawaan ponsel</string>
+    <string name="screens_usual">Video sehari-hari</string>
+    <string name="screens_from_rule">Diputar sesuai aturan</string>
+    <string name="screens_inactive">Wallpaper lain sedang tampil</string>
+    <string name="screens_inactive_note">Aktifkan lagi LinkWallpaper untuk menampilkan layar di atas.</string>
+    <string name="screens_reactivate">Aktifkan lagi LinkWallpaper</string>
+    <string name="screens_guide">Pilih video di ponsel untuk layar utama dan layar kunci. Anda juga bisa mengetuk Bagikan di galeri, lalu memilih LinkWallpaper.</string>
+    <string name="screens_now_title">Sedang tampil</string>
+    <string name="screens_rule_on">Aturan aktif</string>
+    <string name="screens_rule_on_slot">Aturan aktif: %1$s</string>
+    <string name="screens_show_rule">Lihat aturan</string>
+    <string name="screens_usual_title">Layar sehari-hari</string>
+    <string name="screens_usual_note">Tampil saat tidak ada aturan yang berlaku.</string>
+    <string name="screens_change_usual">Ganti video sehari-hari</string>
+
+    <string name="video_pick">Pilih video dari ponsel</string>
+    <string name="video_label">Video</string>
+    <string name="empty_title">Belum ada video</string>
+    <string name="empty_body">Ketuk tombol di atas untuk memilih video dari ponsel. Anda juga bisa mengetuk Bagikan di galeri, lalu memilih LinkWallpaper.</string>
+
+    <string name="status_importing">Mengimpor video</string>
+
+    <string name="error_busy">Video lain sedang diimpor. Coba lagi setelah selesai.</string>
+    <string name="error_import_failed">Video tidak dapat diimpor. Pastikan file tersebut adalah video dan ruang penyimpanan masih tersedia.</string>
+    <string name="error_no_live_wallpaper">Perangkat ini tidak dapat membuka wallpaper animasi.</string>
+
+    <string name="apply_title">Di mana Anda ingin menggunakannya?</string>
+    <string name="apply_both">Layar utama dan layar kunci</string>
+    <string name="apply_home">Layar utama</string>
+    <string name="apply_lock">Layar kunci</string>
+    <string name="apply_done">Diterapkan</string>
+    <string name="apply_done_later">Disimpan sebagai video sehari-hari. Layar dengan aturan aktif akan berubah setelah aturan berakhir.</string>
+    <string name="apply_in_use">Digunakan di: %1$s</string>
+    <string name="stop_using">Kembali ke wallpaper bawaan</string>
+    <string name="stop_using_done">Wallpaper bawaan ponsel sudah dipulihkan</string>
+    <string name="delete_video">Hapus video</string>
+    <string name="delete_video_title">Hapus video ini?</string>
+    <string name="delete_video_body">Salinan di aplikasi ini dan aturan yang menggunakannya akan dihapus.</string>
+    <string name="delete_confirm">Hapus</string>
+    <string name="in_use_home">Utama</string>
+    <string name="in_use_lock">Kunci</string>
+
+    <string name="apply_with_rule">Buat aturan waktu atau tempat</string>
+
+    <string name="rules_title">Aturan waktu dan tempat</string>
+    <string name="rules_empty_title">Belum ada aturan</string>
+    <string name="rules_empty_body">Tampilkan video berbeda sesuai waktu dan tempat, misalnya hanya di rumah sepulang kerja atau hanya pada pagi akhir pekan.</string>
+    <string name="rules_add">Buat aturan</string>
+    <string name="rules_priority">Jika beberapa aturan berlaku bersamaan, yang lebih atas di daftar akan diputar.</string>
+    <string name="rule_saved">Aturan disimpan</string>
+    <string name="rule_saved_default">Aturan disimpan. Saat aturan tidak berlaku, wallpaper bawaan ponsel akan tampil.</string>
+    <string name="rule_saved_later">Aturan disimpan. Aturan dimulai pada waktu yang Anda tentukan.</string>
+    <string name="rule_deleted">Aturan dihapus</string>
+    <string name="rule_undo">Urungkan</string>
+    <string name="rule_delete">Hapus aturan</string>
+    <string name="rule_every_day">Setiap hari</string>
+    <string name="rule_all_day">Sepanjang hari</string>
+    <string name="rule_hours">%1$s–%2$s</string>
+    <string name="rule_hours_next_day">%1$s–%2$s hari berikutnya</string>
+    <string name="rule_place_summary">%1$s, dalam jarak %2$d m</string>
+    <string name="rule_playing">Sedang diputar</string>
+    <string name="rule_needs_permission">Izin lokasi nonaktif, jadi aturan ini tidak berlaku.</string>
+
+    <string name="editor_title">Aturan waktu dan tempat</string>
+    <string name="editor_explanation">Video ini hanya diputar jika semua syarat yang diaktifkan terpenuhi. Selain itu, video sehari-hari yang diputar, atau wallpaper bawaan ponsel jika belum ada.</string>
+    <string name="editor_video">Video</string>
+    <string name="editor_target">Layar</string>
+    <string name="editor_target_both">Keduanya</string>
+    <string name="editor_needs_condition">Aktifkan waktu atau tempat.</string>
+    <string name="editor_needs_day">Pilih setidaknya satu hari.</string>
+    <string name="editor_time">Waktu</string>
+    <string name="editor_start">Mulai</string>
+    <string name="editor_end">Selesai</string>
+    <string name="editor_next_day">Dimulai pada hari yang dipilih dan berlanjut hingga hari berikutnya.</string>
+    <string name="editor_place">Tempat</string>
+    <string name="editor_no_place">Pilih tempat.</string>
+    <string name="editor_chosen_place">Tempat yang dipilih: %1$s</string>
+    <string name="editor_finding_place">Mencari tempat</string>
+    <string name="editor_use_current_place">Gunakan lokasi saat ini</string>
+    <string name="editor_address">Alamat atau nama tempat</string>
+    <string name="editor_search">Cari</string>
+    <string name="editor_radius">Dalam %1$d m</string>
+    <string name="editor_location_privacy">Lokasi Anda hanya dibandingkan di ponsel ini dan hanya diperiksa saat layar terlihat.</string>
+    <string name="editor_save">Simpan</string>
+    <string name="editor_confirm">OK</string>
+    <string name="editor_cancel">Batal</string>
+    <string name="place_saved_here">Lokasi tersimpan</string>
+
+    <string name="error_location_permission">Untuk memakai aturan tempat, izinkan lokasi akurat.</string>
+    <string name="error_no_location">Lokasi Anda tidak ditemukan. Pastikan lokasi sudah diaktifkan.</string>
+    <string name="error_no_address">Alamat tidak ditemukan. Coba masukkan alamat lengkap.</string>
+</resources>

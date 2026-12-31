@@ -44,6 +44,8 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.Hyphens
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import dev.linkwall.R
 import dev.linkwall.condition.PlayRule
@@ -53,8 +55,6 @@ import dev.linkwall.wallpaper.WallpaperSlots
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.time.LocalDateTime
-import java.time.format.DateTimeFormatter
-import java.util.Locale
 
 private const val PHONE_ASPECT_RATIO = 9f / 18.5f
 private const val INACTIVE_ALPHA = 0.35f
@@ -71,8 +71,6 @@ private val OverlayShadow = Shadow(color = Color.Black.copy(alpha = 0.6f), blurR
 /** 밝은 영상 위에서도 시계가 읽히도록 위쪽만 어둡게 한다. */
 private val ClockShade = Brush.verticalGradient(0f to Color.Black.copy(alpha = 0.6f), 0.45f to Color.Transparent)
 private val HomeItemColor = Color.White.copy(alpha = 0.85f)
-private val ClockFormat = DateTimeFormatter.ofPattern("H:mm", Locale.KOREAN)
-private val DateFormat = DateTimeFormatter.ofPattern("M월 d일 EEEE", Locale.KOREAN)
 
 /**
  * 잠금화면과 배경화면에 지금 어떤 영상이 나오는지 휴대폰 모양으로 보여 준다.
@@ -233,7 +231,8 @@ private fun UsualScreens(
                     DefaultWallpaperImage(slot, loadDefaultWallpaper, thumbnailModifier)
                 }
                 Column(Modifier.weight(1f)) {
-                    Text(slotName(slot), style = MaterialTheme.typography.titleMedium)
+                    // 독일어처럼 한 단어가 칸보다 길면 하이픈을 넣어 나눈다.
+                    Text(slotName(slot), style = MaterialTheme.typography.titleMedium.copy(hyphens = Hyphens.Auto))
                     if (video == null) SecondaryText(stringResource(R.string.screens_default))
                 }
             }
@@ -299,6 +298,7 @@ private fun PhonePreview(
         Text(
             slotName(slot),
             style = MaterialTheme.typography.titleMedium,
+            textAlign = TextAlign.Center,
         )
         val status = when {
             !isActive -> R.string.screens_inactive.takeIf { isNeeded }
@@ -310,6 +310,7 @@ private fun PhonePreview(
         Text(
             status?.let { stringResource(it) }.orEmpty(),
             style = MaterialTheme.typography.bodySmall,
+            textAlign = TextAlign.Center,
             color = with(MaterialTheme.colorScheme) { if (isActive && isFromRule) primary else onSurfaceVariant },
         )
     }
@@ -343,8 +344,12 @@ private fun BoxScope.LockOverlay() {
         modifier = Modifier.align(Alignment.TopCenter).padding(top = 32.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(ClockFormat.format(now), style = MaterialTheme.typography.headlineMedium.merge(overlayStyle))
-        Text(DateFormat.format(now), style = MaterialTheme.typography.bodySmall.merge(overlayStyle))
+        Text(timeText(now), style = MaterialTheme.typography.headlineMedium.merge(overlayStyle))
+        Text(
+            dateText(now),
+            style = MaterialTheme.typography.bodySmall.merge(overlayStyle),
+            textAlign = TextAlign.Center,
+        )
     }
 }
 

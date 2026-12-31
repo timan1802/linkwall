@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkWallpaper</string>
+    <string name="share_target_label">Usar como papel de parede</string>
+    <string name="wallpaper_description">Reproduz o vídeo escolhido na tela inicial e na tela de bloqueio.</string>
+
+    <string name="tab_screens">Telas</string>
+    <string name="tab_videos">Vídeos</string>
+    <string name="tab_rules">Regras</string>
+    <string name="back">Voltar</string>
+
+    <string name="screens_choose_video">Escolher um vídeo</string>
+    <string name="screens_empty">Vazio</string>
+    <string name="screens_default">Papel de parede padrão</string>
+    <string name="screens_usual">Vídeo habitual</string>
+    <string name="screens_from_rule">Por uma regra</string>
+    <string name="screens_inactive">Outro papel de parede ativo</string>
+    <string name="screens_inactive_note">Ative o LinkWallpaper novamente para ver as telas acima.</string>
+    <string name="screens_reactivate">Ativar o LinkWallpaper novamente</string>
+    <string name="screens_guide">Escolha um vídeo do celular para usar na tela inicial e na tela de bloqueio. Você também pode tocar em Compartilhar na galeria e escolher o LinkWallpaper.</string>
+    <string name="screens_now_title">Em exibição agora</string>
+    <string name="screens_rule_on">Regra ativa</string>
+    <string name="screens_rule_on_slot">Regra ativa: %1$s</string>
+    <string name="screens_show_rule">Ver regra</string>
+    <string name="screens_usual_title">Telas habituais</string>
+    <string name="screens_usual_note">Aparecem quando nenhuma regra se aplica.</string>
+    <string name="screens_change_usual">Mudar o vídeo habitual</string>
+
+    <string name="video_pick">Escolher um vídeo do celular</string>
+    <string name="video_label">Vídeo</string>
+    <string name="empty_title">Ainda não há vídeos</string>
+    <string name="empty_body">Toque no botão acima para escolher um vídeo do celular. Você também pode tocar em Compartilhar na galeria e escolher o LinkWallpaper.</string>
+
+    <string name="status_importing">Importando vídeo</string>
+
+    <string name="error_busy">Outro vídeo está sendo importado. Tente de novo quando terminar.</string>
+    <string name="error_import_failed">Não foi possível importar o vídeo. Verifique se é um arquivo de vídeo e se há espaço livre.</string>
+    <string name="error_no_live_wallpaper">Este aparelho não consegue abrir papéis de parede animados.</string>
+
+    <string name="apply_title">Onde você quer usar?</string>
+    <string name="apply_both">Início e bloqueio</string>
+    <string name="apply_home">Tela inicial</string>
+    <string name="apply_lock">Tela de bloqueio</string>
+    <string name="apply_done">Aplicado</string>
+    <string name="apply_done_later">Salvo como vídeo habitual. As telas com regra ativa vão mudar quando a regra terminar.</string>
+    <string name="apply_in_use">Em uso: %1$s</string>
+    <string name="stop_using">Voltar ao papel de parede padrão</string>
+    <string name="stop_using_done">O papel de parede padrão do celular voltou</string>
+    <string name="delete_video">Excluir vídeo</string>
+    <string name="delete_video_title">Excluir este vídeo?</string>
+    <string name="delete_video_body">A cópia salva neste app e as regras que usam o vídeo serão excluídas.</string>
+    <string name="delete_confirm">Excluir</string>
+    <string name="in_use_home">Início</string>
+    <string name="in_use_lock">Bloqueio</string>
+
+    <string name="apply_with_rule">Criar regra de horário ou local</string>
+
+    <string name="rules_title">Regras de horário e local</string>
+    <string name="rules_empty_title">Ainda não há regras</string>
+    <string name="rules_empty_body">Mostre um vídeo diferente conforme o horário e o local, como só em casa depois do trabalho ou só nas manhãs de fim de semana.</string>
+    <string name="rules_add">Criar regra</string>
+    <string name="rules_priority">Se houver mais de uma regra ao mesmo tempo, vale a que estiver mais acima na lista.</string>
+    <string name="rule_saved">Regra salva</string>
+    <string name="rule_saved_default">Regra salva. Quando ela não se aplica, aparece o papel de parede padrão do celular.</string>
+    <string name="rule_saved_later">Regra salva. Ela começa no horário escolhido.</string>
+    <string name="rule_deleted">Regra excluída</string>
+    <string name="rule_undo">Desfazer</string>
+    <string name="rule_delete">Excluir regra</string>
+    <string name="rule_every_day">Todos os dias</string>
+    <string name="rule_all_day">O dia todo</string>
+    <string name="rule_hours">%1$s – %2$s</string>
+    <string name="rule_hours_next_day">%1$s – %2$s do dia seguinte</string>
+    <string name="rule_place_summary">%1$s, até %2$d m</string>
+    <string name="rule_playing">Em exibição agora</string>
+    <string name="rule_needs_permission">A permissão de localização está desativada, então esta regra não funciona.</string>
+
+    <string name="editor_title">Regra de horário e local</string>
+    <string name="editor_explanation">Este vídeo só aparece quando todas as condições ativadas são atendidas. Fora isso, aparece o vídeo habitual ou, se não houver um, o papel de parede padrão do celular.</string>
+    <string name="editor_video">Vídeo</string>
+    <string name="editor_target">Tela</string>
+    <string name="editor_target_both">Ambas</string>
+    <string name="editor_needs_condition">Ative o horário ou o local.</string>
+    <string name="editor_needs_day">Escolha pelo menos um dia.</string>
+    <string name="editor_time">Horário</string>
+    <string name="editor_start">Início</string>
+    <string name="editor_end">Fim</string>
+    <string name="editor_next_day">Começa nos dias escolhidos e continua até o dia seguinte.</string>
+    <string name="editor_place">Local</string>
+    <string name="editor_no_place">Escolha um local.</string>
+    <string name="editor_chosen_place">Local escolhido: %1$s</string>
+    <string name="editor_finding_place">Procurando o local</string>
+    <string name="editor_use_current_place">Usar minha localização atual</string>
+    <string name="editor_address">Endereço ou nome do local</string>
+    <string name="editor_search">Buscar</string>
+    <string name="editor_radius">Até %1$d m</string>
+    <string name="editor_location_privacy">Sua localização é comparada só neste celular e verificada só enquanto a tela está visível.</string>
+    <string name="editor_save">Salvar</string>
+    <string name="editor_confirm">OK</string>
+    <string name="editor_cancel">Cancelar</string>
+    <string name="place_saved_here">Local salvo</string>
+
+    <string name="error_location_permission">Para usar regras de local, permita a localização exata.</string>
+    <string name="error_no_location">Não foi possível encontrar sua localização. Verifique se a localização está ativada.</string>
+    <string name="error_no_address">Endereço não encontrado. Tente o endereço completo.</string>
+</resources>

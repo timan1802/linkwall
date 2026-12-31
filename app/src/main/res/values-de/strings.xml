@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkWallpaper</string>
+    <string name="share_target_label">Als Hintergrund verwenden</string>
+    <string name="wallpaper_description">Spielt das gewählte Video auf Start- und Sperrbildschirm ab.</string>
+
+    <string name="tab_screens">Bildschirme</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_rules">Regeln</string>
+    <string name="back">Zurück</string>
+
+    <string name="screens_choose_video">Video auswählen</string>
+    <string name="screens_empty">Leer</string>
+    <string name="screens_default">Standard­hintergrund des Handys</string>
+    <string name="screens_usual">Übliches Video</string>
+    <string name="screens_from_rule">Läuft durch Regel</string>
+    <string name="screens_inactive">Anderer Hintergrund aktiv</string>
+    <string name="screens_inactive_note">Schalte LinkWallpaper wieder ein, um die Bildschirme oben zu sehen.</string>
+    <string name="screens_reactivate">LinkWallpaper wieder einschalten</string>
+    <string name="screens_guide">Wähle ein Video auf deinem Handy für Start- und Sperrbildschirm. Du kannst auch in der Galerie auf „Teilen“ tippen und LinkWallpaper auswählen.</string>
+    <string name="screens_now_title">Aktuell zu sehen</string>
+    <string name="screens_rule_on">Regel aktiv</string>
+    <string name="screens_rule_on_slot">Regel aktiv: %1$s</string>
+    <string name="screens_show_rule">Regel ansehen</string>
+    <string name="screens_usual_title">Übliche Bildschirme</string>
+    <string name="screens_usual_note">Zu sehen, wenn keine Regel greift.</string>
+    <string name="screens_change_usual">Übliches Video ändern</string>
+
+    <string name="video_pick">Video vom Handy auswählen</string>
+    <string name="video_label">Video</string>
+    <string name="empty_title">Noch keine Videos</string>
+    <string name="empty_body">Tippe oben auf die Schaltfläche, um ein Video vom Handy auszuwählen. Du kannst auch in der Galerie auf „Teilen“ tippen und LinkWallpaper auswählen.</string>
+
+    <string name="status_importing">Video wird importiert</string>
+
+    <string name="error_busy">Ein anderes Video wird gerade importiert. Versuche es danach noch einmal.</string>
+    <string name="error_import_failed">Das Video konnte nicht importiert werden. Prüfe, ob es eine Videodatei ist und genug Speicherplatz frei ist.</string>
+    <string name="error_no_live_wallpaper">Auf diesem Gerät lassen sich keine Live-Hintergründe öffnen.</string>
+
+    <string name="apply_title">Wo möchtest du es verwenden?</string>
+    <string name="apply_both">Start- und Sperrbildschirm</string>
+    <string name="apply_home">Startbildschirm</string>
+    <string name="apply_lock">Sperrbildschirm</string>
+    <string name="apply_done">Angewendet</string>
+    <string name="apply_done_later">Als übliches Video gespeichert. Bildschirme mit aktiver Regel wechseln, sobald die Regel endet.</string>
+    <string name="apply_in_use">In Verwendung: %1$s</string>
+    <string name="stop_using">Standardhintergrund wiederherstellen</string>
+    <string name="stop_using_done">Der Standardhintergrund ist wieder aktiv</string>
+    <string name="delete_video">Video löschen</string>
+    <string name="delete_video_title">Dieses Video löschen?</string>
+    <string name="delete_video_body">Die Kopie in dieser App und alle Regeln mit diesem Video werden gelöscht.</string>
+    <string name="delete_confirm">Löschen</string>
+    <string name="in_use_home">Start</string>
+    <string name="in_use_lock">Sperre</string>
+
+    <string name="apply_with_rule">Zeit- oder Ortsregel erstellen</string>
+
+    <string name="rules_title">Zeit- und Ortsregeln</string>
+    <string name="rules_empty_title">Noch keine Regeln</string>
+    <string name="rules_empty_body">Zeige zu bestimmten Zeiten und an bestimmten Orten ein anderes Video, zum Beispiel nur nach Feierabend zu Hause oder nur am Wochenende morgens.</string>
+    <string name="rules_add">Regel erstellen</string>
+    <string name="rules_priority">Wenn sich Regeln überschneiden, gilt die obere in der Liste.</string>
+    <string name="rule_saved">Regel gespeichert</string>
+    <string name="rule_saved_default">Regel gespeichert. Greift sie nicht, ist der Standardhintergrund des Handys zu sehen.</string>
+    <string name="rule_saved_later">Regel gespeichert. Sie beginnt zur festgelegten Zeit.</string>
+    <string name="rule_deleted">Regel gelöscht</string>
+    <string name="rule_undo">Rückgängig</string>
+    <string name="rule_delete">Regel löschen</string>
+    <string name="rule_every_day">Jeden Tag</string>
+    <string name="rule_all_day">Ganztägig</string>
+    <string name="rule_hours">%1$s–%2$s</string>
+    <string name="rule_hours_next_day">%1$s–%2$s am Folgetag</string>
+    <string name="rule_place_summary">%1$s, im Umkreis von %2$d m</string>
+    <string name="rule_playing">Läuft gerade</string>
+    <string name="rule_needs_permission">Die Standortberechtigung ist aus, daher greift diese Regel nicht.</string>
+
+    <string name="editor_title">Zeit- und Ortsregel</string>
+    <string name="editor_explanation">Dieses Video läuft nur, wenn alle eingeschalteten Bedingungen erfüllt sind. Sonst läuft dein übliches Video oder, falls keines festgelegt ist, der Standardhintergrund des Handys.</string>
+    <string name="editor_video">Video</string>
+    <string name="editor_target">Bildschirm</string>
+    <string name="editor_target_both">Beide</string>
+    <string name="editor_needs_condition">Schalte Zeit oder Ort ein.</string>
+    <string name="editor_needs_day">Wähle mindestens einen Tag.</string>
+    <string name="editor_time">Zeit</string>
+    <string name="editor_start">Beginn</string>
+    <string name="editor_end">Ende</string>
+    <string name="editor_next_day">Beginnt an den gewählten Tagen und dauert bis zum nächsten Tag.</string>
+    <string name="editor_place">Ort</string>
+    <string name="editor_no_place">Wähle einen Ort.</string>
+    <string name="editor_chosen_place">Gewählter Ort: %1$s</string>
+    <string name="editor_finding_place">Ort wird gesucht</string>
+    <string name="editor_use_current_place">Aktuellen Standort verwenden</string>
+    <string name="editor_address">Adresse oder Ortsname</string>
+    <string name="editor_search">Suchen</string>
+    <string name="editor_radius">Bis %1$d m</string>
+    <string name="editor_location_privacy">Dein Standort wird nur auf diesem Handy verglichen und nur geprüft, solange der Bildschirm zu sehen ist.</string>
+    <string name="editor_save">Speichern</string>
+    <string name="editor_confirm">OK</string>
+    <string name="editor_cancel">Abbrechen</string>
+    <string name="place_saved_here">Gespeicherter Ort</string>
+
+    <string name="error_location_permission">Erlaube für Ortsregeln den genauen Standort.</string>
+    <string name="error_no_location">Dein Standort wurde nicht gefunden. Prüfe, ob der Standort eingeschaltet ist.</string>
+    <string name="error_no_address">Diese Adresse wurde nicht gefunden. Versuche es mit der vollständigen Adresse.</string>
+</resources>

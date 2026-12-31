@@ -37,7 +37,6 @@ import dev.linkwall.video.SavedVideo
 import dev.linkwall.wallpaper.ApplyTarget
 import java.time.DayOfWeek
 import java.time.format.TextStyle
-import java.util.Locale
 
 private val RuleThumbnailWidth = 56.dp
 
@@ -169,17 +168,15 @@ private fun timeSummary(time: TimeWindow): String {
     val days = if (time.days.size == DayOfWeek.entries.size) {
         stringResource(R.string.rule_every_day)
     } else {
-        time.days.sorted().joinToString(" ") { shortName(it) }
+        time.days.sorted().map { dayName(it, TextStyle.SHORT) }.joinToString(" ")
     }
     val hours = when {
         time.start == time.end -> stringResource(R.string.rule_all_day)
-        time.crossesMidnight -> stringResource(R.string.rule_hours_next_day, "${time.start}", "${time.end}")
-        else -> stringResource(R.string.rule_hours, "${time.start}", "${time.end}")
+        time.crossesMidnight -> stringResource(R.string.rule_hours_next_day, timeText(time.start), timeText(time.end))
+        else -> stringResource(R.string.rule_hours, timeText(time.start), timeText(time.end))
     }
     return "$days $hours"
 }
-
-fun shortName(day: DayOfWeek): String = day.getDisplayName(TextStyle.SHORT, Locale.KOREAN)
 
 @Composable
 fun targetName(target: ApplyTarget): String = stringResource(

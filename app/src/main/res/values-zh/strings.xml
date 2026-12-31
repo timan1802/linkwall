@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkWallpaper</string>
+    <string name="share_target_label">设为壁纸</string>
+    <string name="wallpaper_description">在主屏幕和锁屏上播放您选择的视频。</string>
+
+    <string name="tab_screens">屏幕</string>
+    <string name="tab_videos">视频</string>
+    <string name="tab_rules">规则</string>
+    <string name="back">返回</string>
+
+    <string name="screens_choose_video">选择视频</string>
+    <string name="screens_empty">空</string>
+    <string name="screens_default">手机默认壁纸</string>
+    <string name="screens_usual">日常视频</string>
+    <string name="screens_from_rule">按规则播放</string>
+    <string name="screens_inactive">正在显示其他壁纸</string>
+    <string name="screens_inactive_note">重新开启 LinkWallpaper 后，将显示为上方的样子。</string>
+    <string name="screens_reactivate">重新开启 LinkWallpaper</string>
+    <string name="screens_guide">选择手机里的视频，即可用于主屏幕和锁屏。也可以在相册中点按“分享”，然后选择 LinkWallpaper。</string>
+    <string name="screens_now_title">当前显示</string>
+    <string name="screens_rule_on">规则生效中</string>
+    <string name="screens_rule_on_slot">%1$s规则生效中</string>
+    <string name="screens_show_rule">查看规则</string>
+    <string name="screens_usual_title">日常屏幕</string>
+    <string name="screens_usual_note">没有规则生效时显示。</string>
+    <string name="screens_change_usual">更换日常视频</string>
+
+    <string name="video_pick">从手机中选择视频</string>
+    <string name="video_label">视频</string>
+    <string name="empty_title">还没有视频</string>
+    <string name="empty_body">点按上方按钮，从手机中选择视频。也可以在相册中点按“分享”，然后选择 LinkWallpaper。</string>
+
+    <string name="status_importing">正在导入视频</string>
+
+    <string name="error_busy">正在导入另一个视频，请完成后再试。</string>
+    <string name="error_import_failed">无法导入视频。请确认它是视频文件，并且存储空间充足。</string>
+    <string name="error_no_live_wallpaper">此设备无法打开动态壁纸。</string>
+
+    <string name="apply_title">要用在哪里？</string>
+    <string name="apply_both">主屏幕和锁屏</string>
+    <string name="apply_home">主屏幕</string>
+    <string name="apply_lock">锁屏</string>
+    <string name="apply_done">已应用</string>
+    <string name="apply_done_later">已设为日常视频。规则生效中的屏幕会在规则结束后更换。</string>
+    <string name="apply_in_use">使用位置：%1$s</string>
+    <string name="stop_using">恢复默认壁纸</string>
+    <string name="stop_using_done">已恢复手机默认壁纸</string>
+    <string name="delete_video">删除视频</string>
+    <string name="delete_video_title">删除此视频？</string>
+    <string name="delete_video_body">应用内的视频副本以及使用它的规则都会被删除。</string>
+    <string name="delete_confirm">删除</string>
+    <string name="in_use_home">主屏</string>
+    <string name="in_use_lock">锁屏</string>
+
+    <string name="apply_with_rule">创建时间或地点规则</string>
+
+    <string name="rules_title">时间和地点规则</string>
+    <string name="rules_empty_title">还没有规则</string>
+    <string name="rules_empty_body">可以按时间和地点显示不同的视频，例如只在下班回家后，或只在周末早上。</string>
+    <string name="rules_add">创建规则</string>
+    <string name="rules_priority">规则重叠时，播放列表中靠上的那一个。</string>
+    <string name="rule_saved">规则已保存</string>
+    <string name="rule_saved_default">规则已保存。不符合规则时显示手机默认壁纸。</string>
+    <string name="rule_saved_later">规则已保存，将在您设定的时间生效。</string>
+    <string name="rule_deleted">规则已删除</string>
+    <string name="rule_undo">撤销</string>
+    <string name="rule_delete">删除规则</string>
+    <string name="rule_every_day">每天</string>
+    <string name="rule_all_day">全天</string>
+    <string name="rule_hours">%1$s–%2$s</string>
+    <string name="rule_hours_next_day">%1$s–次日 %2$s</string>
+    <string name="rule_place_summary">%1$s %2$d 米内</string>
+    <string name="rule_playing">正在播放</string>
+    <string name="rule_needs_permission">位置权限已关闭，此规则无法生效。</string>
+
+    <string name="editor_title">时间和地点规则</string>
+    <string name="editor_explanation">只有开启的条件全部满足时才会播放此视频。其他时候播放日常视频；如果没有设置，则显示手机默认壁纸。</string>
+    <string name="editor_video">播放的视频</string>
+    <string name="editor_target">播放的屏幕</string>
+    <string name="editor_target_both">两者</string>
+    <string name="editor_needs_condition">请开启时间或地点。</string>
+    <string name="editor_needs_day">请至少选择一天。</string>
+    <string name="editor_time">时间</string>
+    <string name="editor_start">开始</string>
+    <string name="editor_end">结束</string>
+    <string name="editor_next_day">从所选日期开始，持续到第二天。</string>
+    <string name="editor_place">地点</string>
+    <string name="editor_no_place">请选择地点。</string>
+    <string name="editor_chosen_place">已选地点：%1$s</string>
+    <string name="editor_finding_place">正在查找地点</string>
+    <string name="editor_use_current_place">使用当前位置</string>
+    <string name="editor_address">地址或地点名称</string>
+    <string name="editor_search">搜索</string>
+    <string name="editor_radius">%1$d 米内</string>
+    <string name="editor_location_privacy">您的位置只在这部手机上进行比较，并且只在屏幕可见时检查。</string>
+    <string name="editor_save">保存</string>
+    <string name="editor_confirm">确定</string>
+    <string name="editor_cancel">取消</string>
+    <string name="place_saved_here">已保存的位置</string>
+
+    <string name="error_location_permission">要使用地点规则，请允许使用精确位置。</string>
+    <string name="error_no_location">找不到您的位置。请确认已开启定位功能。</string>
+    <string name="error_no_address">找不到该地址。请尝试输入完整的街道地址。</string>
+</resources>

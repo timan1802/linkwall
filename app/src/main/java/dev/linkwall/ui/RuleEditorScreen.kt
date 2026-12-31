@@ -10,8 +10,11 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -44,6 +47,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -53,6 +58,7 @@ import dev.linkwall.video.SavedVideo
 import dev.linkwall.wallpaper.ApplyTarget
 import java.time.DayOfWeek
 import java.time.LocalTime
+import java.time.format.TextStyle
 
 private val SectionSpacing = 24.dp
 private val ChipSpacing = 8.dp
@@ -143,7 +149,8 @@ private fun VideoPicker(videos: List<SavedVideo>, selectedName: String, onSelect
 private fun TargetPicker(selected: ApplyTarget, onSelect: (ApplyTarget) -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(ChipSpacing)) {
         Text(stringResource(R.string.editor_target), style = MaterialTheme.typography.titleMedium)
-        SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+        // 한 칸만 두 줄이 되어도 세 칸의 높이를 맞춘다.
+        SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().height(IntrinsicSize.Max)) {
             ApplyTarget.entries.forEachIndexed { index, target ->
                 SegmentedButton(
                     selected = target == selected,
@@ -151,8 +158,12 @@ private fun TargetPicker(selected: ApplyTarget, onSelect: (ApplyTarget) -> Unit)
                     shape = SegmentedButtonDefaults.itemShape(index, ApplyTarget.entries.size),
                     icon = {},
                     colors = selectedSegmentColors(),
+                    modifier = Modifier.fillMaxHeight(),
                 ) {
-                    Text(if (target == ApplyTarget.BOTH) stringResource(R.string.editor_target_both) else targetName(target))
+                    Text(
+                        if (target == ApplyTarget.BOTH) stringResource(R.string.editor_target_both) else targetName(target),
+                        textAlign = TextAlign.Center,
+                    )
                 }
             }
         }
@@ -199,7 +210,12 @@ private fun TimeCondition(draft: RuleDraft, change: ((RuleDraft) -> RuleDraft) -
                         selected = isSelected,
                         onClick = { changeTime { it.copy(days = if (isSelected) it.days - day else it.days + day) } },
                         label = {
-                            Text(shortName(day), textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+                            val fullName = dayName(day, TextStyle.FULL)
+                            Text(
+                                dayName(day, TextStyle.NARROW),
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.fillMaxWidth().semantics { contentDescription = fullName },
+                            )
                         },
                         modifier = Modifier.weight(1f),
                     )
@@ -232,11 +248,11 @@ private fun TimeButton(@StringRes labelRes: Int, time: LocalTime, modifier: Modi
     ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
             SmallNote(stringResource(labelRes))
-            Text("$time", style = MaterialTheme.typography.headlineSmall)
+            Text(timeText(time), style = MaterialTheme.typography.headlineSmall)
         }
     }
     if (isPicking) {
-        val picker = rememberTimePickerState(time.hour, time.minute, is24Hour = true)
+        val picker = rememberTimePickerState(time.hour, time.minute, is24Hour = uses24Hours())
         AlertDialog(
             onDismissRequest = { isPicking = false },
             text = { TimePicker(picker) },
