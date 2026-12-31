@@ -23,8 +23,8 @@ android {
         applicationId = "dev.linkwall"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.1.1"
+        versionCode = 3
+        versionName = "0.1.2"
     }
 
     signingConfigs {
@@ -59,6 +59,10 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
+    }
+    androidResources {
+        // Android 13+ 의 앱별 언어 설정에 지원 언어를 올린다. 기본 언어는 res/resources.properties.
+        generateLocaleConfig = true
     }
     buildFeatures {
         compose = true

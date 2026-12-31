@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">링크월</string>
+    <string name="share_target_label">배경화면으로 만들기</string>
+    <string name="wallpaper_description">공유한 영상을 배경화면과 잠금화면에 재생합니다.</string>
+
+    <string name="tab_screens">화면</string>
+    <string name="tab_videos">영상</string>
+    <string name="tab_rules">조건</string>
+    <string name="back">뒤로</string>
+
+    <string name="screens_choose_video">영상 고르기</string>
+    <string name="screens_empty">비어 있음</string>
+    <string name="screens_default">휴대폰 기본 배경</string>
+    <string name="screens_usual">평소 영상</string>
+    <string name="screens_from_rule">조건에 맞는 영상</string>
+    <string name="screens_inactive">다른 배경화면이 나오는 중</string>
+    <string name="screens_inactive_note">링크월을 다시 켜면 위 모습대로 나와요.</string>
+    <string name="screens_reactivate">링크월 다시 켜기</string>
+    <string name="screens_guide">틱톡, 유튜브, 인스타그램에서 공유를 누르고 링크월을 고르면 그 영상을 배경화면과 잠금화면으로 쓸 수 있어요.</string>
+    <string name="screens_now_title">지금 나오는 화면</string>
+    <string name="screens_rule_on">조건 적용 중</string>
+    <string name="screens_rule_on_slot">%1$s에 조건 적용 중</string>
+    <string name="screens_show_rule">조건 보기</string>
+    <string name="screens_usual_title">평소 화면</string>
+    <string name="screens_usual_note">조건에 맞지 않을 때 나와요.</string>
+    <string name="screens_change_usual">평소 영상 바꾸기</string>
+
+    <string name="link_label">영상 링크 붙여 넣기</string>
+    <string name="link_download">가져오기</string>
+    <string name="empty_title">아직 가져온 영상이 없어요</string>
+    <string name="empty_body">틱톡, 유튜브, 인스타그램에서 공유를 누르고 링크월을 고르세요. 링크를 위에 붙여 넣어도 됩니다.</string>
+
+    <string name="status_preparing">영상을 찾는 중</string>
+    <string name="status_downloading">가져오는 중 %1$d%%</string>
+    <string name="status_updating">영상을 찾지 못해 추출 기능을 업데이트하는 중</string>
+
+    <string name="error_unsupported_link">틱톡, 유튜브, 인스타그램 영상 링크만 가져올 수 있어요.</string>
+    <string name="error_not_allowed">10분이 넘는 영상과 라이브 방송은 가져올 수 없어요.</string>
+    <string name="error_busy">다른 영상을 가져오는 중이에요. 끝나면 다시 공유해 주세요.</string>
+    <string name="error_failed">영상을 가져오지 못했어요. 공개된 영상인지, 인터넷이 연결되어 있는지 확인해 주세요.</string>
+    <string name="error_no_live_wallpaper">이 기기에서는 라이브 배경화면을 열 수 없어요.</string>
+
+    <string name="site_tiktok">틱톡</string>
+    <string name="site_youtube">유튜브</string>
+    <string name="site_instagram">인스타그램</string>
+
+    <string name="apply_title">어디에 쓸까요?</string>
+    <string name="apply_both">배경화면과 잠금화면</string>
+    <string name="apply_home">배경화면</string>
+    <string name="apply_lock">잠금화면</string>
+    <string name="apply_done">적용했어요</string>
+    <string name="apply_done_later">평소 영상으로 정했어요. 조건이 적용 중인 화면은 조건이 끝나면 바뀌어요.</string>
+    <string name="apply_in_use">지금 쓰는 곳: %1$s</string>
+    <string name="stop_using">기본 배경으로 되돌리기</string>
+    <string name="stop_using_done">휴대폰 기본 배경으로 되돌렸어요</string>
+    <string name="delete_video">영상 삭제</string>
+    <string name="delete_video_title">이 영상을 삭제할까요?</string>
+    <string name="delete_video_body">휴대폰에서 영상 파일이 지워지고, 이 영상으로 만든 조건도 함께 사라져요.</string>
+    <string name="delete_confirm">삭제</string>
+    <string name="in_use_home">배경</string>
+    <string name="in_use_lock">잠금</string>
+
+    <string name="apply_with_rule">시간·장소 조건 만들기</string>
+
+    <string name="rules_title">시간·장소 조건</string>
+    <string name="rules_empty_title">아직 만든 조건이 없어요</string>
+    <string name="rules_empty_body">퇴근 후 집에서만, 주말 아침에만처럼 시간과 장소에 맞춰 다른 영상이 나오게 할 수 있어요.</string>
+    <string name="rules_add">조건 만들기</string>
+    <string name="rules_priority">조건이 겹치면 위에 있는 영상이 나와요.</string>
+    <string name="rule_saved">조건을 저장했어요</string>
+    <string name="rule_saved_default">조건을 저장했어요. 조건에 맞지 않을 때는 휴대폰 기본 배경이 나와요.</string>
+    <string name="rule_saved_later">조건을 저장했어요. 정한 시간이 되면 바뀌어요.</string>
+    <string name="rule_deleted">조건을 삭제했어요</string>
+    <string name="rule_undo">실행 취소</string>
+    <string name="rule_delete">조건 삭제</string>
+    <string name="rule_every_day">매일</string>
+    <string name="rule_all_day">하루 종일</string>
+    <string name="rule_hours">%1$s~%2$s</string>
+    <string name="rule_hours_next_day">%1$s~다음 날 %2$s</string>
+    <string name="rule_place_summary">%1$s %2$dm 안</string>
+    <string name="rule_playing">지금 나오는 중</string>
+    <string name="rule_needs_permission">위치 권한이 꺼져 있어 적용되지 않아요.</string>
+
+    <string name="editor_title">시간·장소 조건</string>
+    <string name="editor_explanation">켠 조건이 모두 맞을 때만 이 영상이 나와요. 그 밖에는 평소 영상이 나오고, 정해 둔 영상이 없으면 휴대폰 기본 배경이 나와요.</string>
+    <string name="editor_video">나올 영상</string>
+    <string name="editor_target">나올 화면</string>
+    <string name="editor_target_both">둘 다</string>
+    <string name="editor_needs_condition">시간이나 장소 중 하나는 켜 주세요.</string>
+    <string name="editor_needs_day">요일을 하나 이상 골라 주세요.</string>
+    <string name="editor_time">시간</string>
+    <string name="editor_start">시작</string>
+    <string name="editor_end">끝</string>
+    <string name="editor_next_day">고른 요일에 시작해 다음 날까지 이어져요.</string>
+    <string name="editor_place">장소</string>
+    <string name="editor_no_place">장소를 골라 주세요.</string>
+    <string name="editor_chosen_place">고른 장소: %1$s</string>
+    <string name="editor_finding_place">장소를 찾는 중</string>
+    <string name="editor_use_current_place">지금 있는 곳으로 정하기</string>
+    <string name="editor_address">주소나 장소 이름</string>
+    <string name="editor_search">찾기</string>
+    <string name="editor_radius">%1$dm 안</string>
+    <string name="editor_location_privacy">내 위치는 이 휴대폰 안에서만 비교해요. 화면이 보일 때만 확인합니다.</string>
+    <string name="editor_save">저장</string>
+    <string name="editor_confirm">확인</string>
+    <string name="editor_cancel">취소</string>
+    <string name="place_saved_here">저장한 위치</string>
+
+    <string name="error_location_permission">장소 조건을 쓰려면 정확한 위치 권한을 허용해 주세요.</string>
+    <string name="error_no_location">지금 위치를 찾지 못했어요. 휴대폰의 위치 기능이 켜져 있는지 확인해 주세요.</string>
+    <string name="error_no_address">그 주소를 찾지 못했어요. 도로명 주소로 다시 찾아보세요.</string>
+</resources>

@@ -6,6 +6,8 @@
 
 틱톡, 유튜브, 인스타그램에서 본 영상을 배경화면과 잠금화면으로 만드는 안드로이드 앱
 
+한국어 | [English](README.en.md)
+
 </div>
 
 <p align="center">
