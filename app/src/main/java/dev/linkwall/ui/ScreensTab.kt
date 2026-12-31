@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -26,6 +27,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -60,6 +62,8 @@ private const val HOME_ICON_COUNT = 4
 private const val PREVIEW_WIDTH_PX = 540
 private const val PREVIEW_HEIGHT_PX = 1110
 private val PhoneFrameWidth = 4.dp
+private val NarrowedPhonesPadding = 28.dp
+private val UsualThumbnailWidth = 56.dp
 private val PhoneShape = RoundedCornerShape(24.dp)
 private val PhoneScreenShape = RoundedCornerShape(20.dp)
 private val OverlayShadow = Shadow(color = Color.Black.copy(alpha = 0.6f), blurRadius = 12f)
@@ -70,7 +74,10 @@ private val HomeItemColor = Color.White.copy(alpha = 0.85f)
 private val ClockFormat = DateTimeFormatter.ofPattern("H:mm", Locale.KOREAN)
 private val DateFormat = DateTimeFormatter.ofPattern("M월 d일 EEEE", Locale.KOREAN)
 
-/** 잠금화면과 배경화면에 지금 어떤 영상이 나오는지 휴대폰 모양으로 보여 준다. */
+/**
+ * 잠금화면과 배경화면에 지금 어떤 영상이 나오는지 휴대폰 모양으로 보여 준다.
+ * 조건이 있으면 지금 나오는 화면과 평소 화면이 다를 수 있어, 평소 화면을 따로 보여 준다.
+ */
 @Composable
 fun ScreensTab(
     videos: List<SavedVideo>,
@@ -81,45 +88,59 @@ fun ScreensTab(
     hasRules: Boolean,
     loadDefaultWallpaper: (WallpaperSlot, Int, Int) -> Bitmap?,
     onOpenVideo: (SavedVideo) -> Unit,
+    onOpenRule: (PlayRule) -> Unit,
     onChooseVideo: () -> Unit,
     onReactivate: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val isReplaced = !activeSlots.containsAll(neededSlots)
+    val title = stringResource(if (hasRules && !isReplaced) R.string.screens_now_title else R.string.app_name)
 
     @Composable
     fun Phone(slot: WallpaperSlot, phoneModifier: Modifier) {
-        val playingName = activeRules[slot]?.videoName ?: slots.assigned(slot)
+        val activeRule = activeRules[slot]
+        val playingName = activeRule?.videoName ?: slots.assigned(slot)
         val video = videos.firstOrNull { it.name == playingName }
         PhonePreview(
             slot = slot,
             video = video,
             isActive = slot in activeSlots,
             isNeeded = neededSlots.isNotEmpty(),
-            isFromRule = slot in activeRules,
+            isFromRule = activeRule != null,
             loadDefaultWallpaper = loadDefaultWallpaper,
-            onClick = { if (video != null) onOpenVideo(video) else onChooseVideo() },
+            onClick = {
+                when {
+                    activeRule != null -> onOpenRule(activeRule)
+                    video != null -> onOpenVideo(video)
+                    else -> onChooseVideo()
+                }
+            },
             modifier = phoneModifier,
         )
     }
 
     @Composable
     fun Controls() {
-        val isReplaced = !activeSlots.containsAll(neededSlots)
         val note = when {
             neededSlots.isEmpty() -> stringResource(R.string.screens_guide)
             isReplaced -> stringResource(R.string.screens_inactive_note)
-            hasRules -> stringResource(R.string.screens_rules_note)
             else -> null
         }
-        if (note != null) {
-            Text(note, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-        Button(onClick = onChooseVideo, modifier = Modifier.fillMaxWidth().heightIn(min = ButtonHeight)) {
-            ButtonLabel(R.drawable.ic_videos, stringResource(R.string.screens_choose_video))
-        }
+        if (note != null) SecondaryText(note)
         if (isReplaced) {
             OutlinedButton(onClick = onReactivate, modifier = Modifier.fillMaxWidth().heightIn(min = ButtonHeight)) {
                 Text(stringResource(R.string.screens_reactivate))
+            }
+        } else {
+            activeRules.values.distinct().forEach { rule ->
+                ActiveRuleCard(rule, activeRules.filterValues { it == rule }.keys, onClick = { onOpenRule(rule) })
+            }
+        }
+        if (hasRules) {
+            UsualScreens(videos, slots, loadDefaultWallpaper, onOpenVideo, onChooseVideo)
+        } else {
+            Button(onClick = onChooseVideo, modifier = Modifier.fillMaxWidth().heightIn(min = ButtonHeight)) {
+                ButtonLabel(R.drawable.ic_videos, stringResource(R.string.screens_choose_video))
             }
         }
     }
@@ -134,7 +155,7 @@ fun ScreensTab(
                 modifier = Modifier.weight(1f).verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(16.dp),
             ) {
-                Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)
+                Text(title, style = MaterialTheme.typography.headlineMedium)
                 Controls()
             }
         }
@@ -143,8 +164,12 @@ fun ScreensTab(
             modifier = modifier.verticalScroll(rememberScrollState()).padding(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            PageTitle(stringResource(R.string.app_name))
-            Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+            PageTitle(title)
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(20.dp),
+                // 평소 화면이 아래에 있다는 것이 스크롤하지 않아도 보이도록 휴대폰을 조금 줄인다.
+                modifier = Modifier.padding(horizontal = if (hasRules) NarrowedPhonesPadding else 0.dp),
+            ) {
                 WallpaperSlot.entries.reversed().forEach { Phone(it, Modifier.weight(1f)) }
             }
             Spacer(Modifier.height(4.dp))
@@ -152,6 +177,76 @@ fun ScreensTab(
         }
     }
 }
+
+/** 지금 화면이 평소와 다른 까닭. */
+@Composable
+private fun ActiveRuleCard(rule: PlayRule, affectedSlots: Set<WallpaperSlot>, onClick: () -> Unit) {
+    val title = affectedSlots.singleOrNull()
+        ?.let { stringResource(R.string.screens_rule_on_slot, slotName(it)) }
+        ?: stringResource(R.string.screens_rule_on)
+    Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surfaceContainerLow) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier.fillMaxWidth().clickable(onClick = onClick).padding(16.dp),
+        ) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+                SecondaryText(ruleSummary(rule))
+            }
+            Text(stringResource(R.string.screens_show_rule), style = MaterialTheme.typography.labelLarge)
+        }
+    }
+}
+
+/** 조건에 맞지 않을 때 돌아갈 화면. */
+@Composable
+private fun UsualScreens(
+    videos: List<SavedVideo>,
+    slots: WallpaperSlots,
+    loadDefaultWallpaper: (WallpaperSlot, Int, Int) -> Bitmap?,
+    onOpenVideo: (SavedVideo) -> Unit,
+    onChooseVideo: () -> Unit,
+) {
+    Column(Modifier.padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(stringResource(R.string.screens_usual_title), style = MaterialTheme.typography.titleLarge)
+        SecondaryText(stringResource(R.string.screens_usual_note))
+    }
+    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        WallpaperSlot.entries.reversed().forEach { slot ->
+            val video = videos.firstOrNull { it.name == slots.assigned(slot) }
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier
+                    .weight(1f)
+                    .clip(MaterialTheme.shapes.medium)
+                    .clickable { if (video != null) onOpenVideo(video) else onChooseVideo() },
+            ) {
+                val thumbnailModifier = Modifier
+                    .width(UsualThumbnailWidth)
+                    .aspectRatio(VIDEO_ASPECT_RATIO)
+                    .clip(MaterialTheme.shapes.small)
+                if (video != null) {
+                    Thumbnail(video, thumbnailModifier)
+                } else {
+                    DefaultWallpaperImage(slot, loadDefaultWallpaper, thumbnailModifier)
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(slotName(slot), style = MaterialTheme.typography.titleMedium)
+                    if (video == null) SecondaryText(stringResource(R.string.screens_default))
+                }
+            }
+        }
+    }
+    OutlinedButton(onClick = onChooseVideo, modifier = Modifier.fillMaxWidth().heightIn(min = ButtonHeight)) {
+        ButtonLabel(R.drawable.ic_videos, stringResource(R.string.screens_change_usual))
+    }
+}
+
+@Composable
+private fun slotName(slot: WallpaperSlot): String =
+    stringResource(if (slot == WallpaperSlot.LOCK) R.string.apply_lock else R.string.apply_home)
 
 @Composable
 private fun PhonePreview(
@@ -180,7 +275,7 @@ private fun PhonePreview(
                 .padding(PhoneFrameWidth),
         ) {
             if (video == null && isActive) {
-                DefaultWallpaperImage(slot, loadDefaultWallpaper)
+                DefaultWallpaperImage(slot, loadDefaultWallpaper, Modifier.fillMaxSize().clip(PhoneScreenShape))
             } else if (video == null) {
                 Text(
                     stringResource(R.string.screens_empty),
@@ -202,7 +297,7 @@ private fun PhonePreview(
             }
         }
         Text(
-            stringResource(if (slot == WallpaperSlot.LOCK) R.string.apply_lock else R.string.apply_home),
+            slotName(slot),
             style = MaterialTheme.typography.titleMedium,
         )
         val status = when {
@@ -215,13 +310,17 @@ private fun PhonePreview(
         Text(
             status?.let { stringResource(it) }.orEmpty(),
             style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            color = with(MaterialTheme.colorScheme) { if (isActive && isFromRule) primary else onSurfaceVariant },
         )
     }
 }
 
 @Composable
-private fun DefaultWallpaperImage(slot: WallpaperSlot, load: (WallpaperSlot, Int, Int) -> Bitmap?) {
+private fun DefaultWallpaperImage(
+    slot: WallpaperSlot,
+    load: (WallpaperSlot, Int, Int) -> Bitmap?,
+    modifier: Modifier,
+) {
     val image by produceState<Bitmap?>(initialValue = null, slot) {
         value = withContext(Dispatchers.IO) { load(slot, PREVIEW_WIDTH_PX, PREVIEW_HEIGHT_PX) }
     }
@@ -230,7 +329,7 @@ private fun DefaultWallpaperImage(slot: WallpaperSlot, load: (WallpaperSlot, Int
             it.asImageBitmap(),
             contentDescription = stringResource(R.string.screens_default),
             contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxSize().clip(PhoneScreenShape),
+            modifier = modifier,
         )
     }
 }

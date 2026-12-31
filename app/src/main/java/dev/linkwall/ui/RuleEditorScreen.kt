@@ -82,7 +82,7 @@ fun RuleEditorScreen(
         val savesFromTopBar = isCompactHeight()
         DetailTopBar(stringResource(R.string.editor_title), onBack = actions.cancel) {
             if (savesFromTopBar) {
-                missingPart(draft)?.let { SecondaryText(stringResource(it)) }
+                missingPart(draft)?.let { SmallNote(stringResource(it)) }
                 SaveButton(draft, actions.save, Modifier.padding(horizontal = 12.dp))
             }
         }
@@ -97,7 +97,7 @@ fun RuleEditorScreen(
             TargetPicker(draft.target) { target -> actions.change { it.copy(target = target) } }
             ConditionCard { TimeCondition(draft, actions.change) }
             ConditionCard { PlaceCondition(draft, hasLocationPermission, actions) }
-            SecondaryText(stringResource(R.string.editor_explanation))
+            SmallNote(stringResource(R.string.editor_explanation))
         }
         if (!savesFromTopBar) SaveBar(draft, actions.save)
     }
@@ -110,7 +110,7 @@ private fun SaveBar(draft: RuleDraft, onSave: () -> Unit) {
         modifier = Modifier.padding(horizontal = PagePadding, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(ChipSpacing),
     ) {
-        missingPart(draft)?.let { SecondaryText(stringResource(it)) }
+        missingPart(draft)?.let { SmallNote(stringResource(it)) }
         SaveButton(draft, onSave, Modifier.fillMaxWidth().heightIn(min = ButtonHeight))
     }
 }
@@ -167,7 +167,7 @@ private fun ConditionCard(content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun SecondaryText(text: String) {
+private fun SmallNote(text: String) {
     Text(text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
@@ -214,7 +214,7 @@ private fun TimeCondition(draft: RuleDraft, change: ((RuleDraft) -> RuleDraft) -
                 }
             }
             if (draft.time.crossesMidnight) {
-                SecondaryText(stringResource(R.string.editor_next_day))
+                SmallNote(stringResource(R.string.editor_next_day))
             }
         }
     }
@@ -231,7 +231,7 @@ private fun TimeButton(@StringRes labelRes: Int, time: LocalTime, modifier: Modi
         modifier = modifier,
     ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-            SecondaryText(stringResource(labelRes))
+            SmallNote(stringResource(labelRes))
             Text("$time", style = MaterialTheme.typography.headlineSmall)
         }
     }
@@ -322,7 +322,7 @@ private fun PlaceCondition(draft: RuleDraft, hasLocationPermission: Boolean, act
                     )
                 }
             }
-            SecondaryText(stringResource(R.string.editor_location_privacy))
+            SmallNote(stringResource(R.string.editor_location_privacy))
         }
     }
 }

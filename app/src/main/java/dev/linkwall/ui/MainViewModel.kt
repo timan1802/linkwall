@@ -91,7 +91,13 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun apply(video: SavedVideo, target: ApplyTarget) {
         app.slotStore.assign(target, video.name)
-        activate(target, nextTab = MainTab.SCREENS, doneMessage = R.string.apply_done)
+        // 조건이 적용 중인 화면은 평소 영상을 바꿔도 그대로라 까닭을 알려 준다.
+        val isHiddenByRule = target.slots.any { app.videoChooser.activeRule(it) != null }
+        activate(
+            target,
+            nextTab = MainTab.SCREENS,
+            doneMessage = if (isHiddenByRule) R.string.apply_done_later else R.string.apply_done,
+        )
     }
 
     /** 이 영상을 쓰던 화면을 휴대폰 기본 배경으로 되돌린다. */
