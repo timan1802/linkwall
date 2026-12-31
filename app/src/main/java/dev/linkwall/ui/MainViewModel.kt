@@ -89,7 +89,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         _state.update { it.copy(tab = MainTab.SCREENS, selected = null, message = R.string.stop_using_done) }
     }
 
-    /** 링크월이 켜져 있어야 하는 화면. */
+    /** 링크월페이퍼가 켜져 있어야 하는 화면. */
     fun neededSlots(slots: WallpaperSlots, rules: List<PlayRule>): Set<WallpaperSlot> =
         WallpaperSlot.entries.filter { slots.assigned(it) != null }.toSet() + rules.flatMap { it.target.slots }
 

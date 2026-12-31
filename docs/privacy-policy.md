@@ -1,4 +1,4 @@
-# 개인정보처리방침 (링크월 Play 버전)
+# 개인정보처리방침 (링크월페이퍼 Play 버전)
 
 - 공개 URL (Play Console에 입력): `https://hellotoday.uk/linkwall/privacy`
 - 원본 파일: `D:/안녕오늘/html/linkwall/privacy.html` (사이트 저장소)

@@ -6,7 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 
-/** 링크월이 지금 라이브 배경화면으로 지정되어 있는지 확인하고, 아니면 시스템 확인 화면을 연다. */
+/** 링크월페이퍼가 지금 라이브 배경화면으로 지정되어 있는지 확인하고, 아니면 시스템 확인 화면을 연다. */
 class WallpaperActivation(private val context: Context) {
     private val manager = WallpaperManager.getInstance(context)
 

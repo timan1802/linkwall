@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">링크월</string>
+    <string name="app_name">링크월페이퍼</string>
     <string name="share_target_label">배경화면으로 만들기</string>
     <string name="wallpaper_description">고른 영상을 배경화면과 잠금화면에 재생합니다.</string>
 
@@ -15,9 +15,9 @@
     <string name="screens_usual">평소 영상</string>
     <string name="screens_from_rule">조건에 맞는 영상</string>
     <string name="screens_inactive">다른 배경화면이 나오는 중</string>
-    <string name="screens_inactive_note">링크월을 다시 켜면 위 모습대로 나와요.</string>
-    <string name="screens_reactivate">링크월 다시 켜기</string>
-    <string name="screens_guide">휴대폰에 있는 영상을 고르면 배경화면과 잠금화면으로 쓸 수 있어요. 갤러리에서 공유를 누르고 링크월을 골라도 됩니다.</string>
+    <string name="screens_inactive_note">링크월페이퍼를 다시 켜면 위 모습대로 나와요.</string>
+    <string name="screens_reactivate">링크월페이퍼 다시 켜기</string>
+    <string name="screens_guide">휴대폰에 있는 영상을 고르면 배경화면과 잠금화면으로 쓸 수 있어요. 갤러리에서 공유를 누르고 링크월페이퍼를 골라도 됩니다.</string>
     <string name="screens_now_title">지금 나오는 화면</string>
     <string name="screens_rule_on">조건 적용 중</string>
     <string name="screens_rule_on_slot">%1$s에 조건 적용 중</string>
@@ -29,7 +29,7 @@
     <string name="video_pick">휴대폰에서 영상 고르기</string>
     <string name="video_label">영상</string>
     <string name="empty_title">아직 가져온 영상이 없어요</string>
-    <string name="empty_body">위 버튼으로 휴대폰에 있는 영상을 고르세요. 갤러리에서 공유를 누르고 링크월을 골라도 됩니다.</string>
+    <string name="empty_body">위 버튼으로 휴대폰에 있는 영상을 고르세요. 갤러리에서 공유를 누르고 링크월페이퍼를 골라도 됩니다.</string>
 
     <string name="status_importing">영상을 가져오는 중</string>
 
