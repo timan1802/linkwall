@@ -102,4 +102,6 @@
     <string name="error_location_permission">Untuk memakai aturan tempat, izinkan lokasi akurat.</string>
     <string name="error_no_location">Lokasi Anda tidak ditemukan. Pastikan lokasi sudah diaktifkan.</string>
     <string name="error_no_address">Alamat tidak ditemukan. Coba masukkan alamat lengkap.</string>
+
+    <string name="privacy_policy">Kebijakan privasi</string>
 </resources>

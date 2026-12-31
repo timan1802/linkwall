@@ -102,4 +102,6 @@
     <string name="error_location_permission">如要使用地點規則，請允許使用精確位置。</string>
     <string name="error_no_location">找不到你的位置。請確認已開啟定位功能。</string>
     <string name="error_no_address">找不到這個地址。請試著輸入完整的街道地址。</string>
+
+    <string name="privacy_policy">隱私權政策</string>
 </resources>

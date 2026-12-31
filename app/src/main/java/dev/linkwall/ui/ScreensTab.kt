@@ -141,6 +141,7 @@ fun ScreensTab(
                 ButtonLabel(R.drawable.ic_videos, stringResource(R.string.screens_choose_video))
             }
         }
+        PrivacyPolicyLink()
     }
 
     if (isCompactHeight()) {

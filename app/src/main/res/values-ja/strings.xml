@@ -102,4 +102,6 @@
     <string name="error_location_permission">場所のルールを使うには、正確な位置情報を許可してください。</string>
     <string name="error_no_location">現在地が見つかりませんでした。位置情報がオンになっているか確認してください。</string>
     <string name="error_no_address">住所が見つかりませんでした。番地まで入力してもう一度お試しください。</string>
+
+    <string name="privacy_policy">プライバシーポリシー</string>
 </resources>

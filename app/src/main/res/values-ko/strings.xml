@@ -102,4 +102,6 @@
     <string name="error_location_permission">장소 조건을 쓰려면 정확한 위치 권한을 허용해 주세요.</string>
     <string name="error_no_location">지금 위치를 찾지 못했어요. 휴대폰의 위치 기능이 켜져 있는지 확인해 주세요.</string>
     <string name="error_no_address">그 주소를 찾지 못했어요. 도로명 주소로 다시 찾아보세요.</string>
+
+    <string name="privacy_policy">개인정보처리방침</string>
 </resources>

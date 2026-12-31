@@ -296,6 +296,8 @@ private fun PlaceCondition(draft: RuleDraft, hasLocationPermission: Boolean, act
                 actions.change { it.copy(usesPlace = on) }
             }
         }
+        // 위치 권한을 묻기 전에 어떻게 쓰는지 알 수 있게 늘 보여 준다.
+        SmallNote(stringResource(R.string.editor_location_privacy))
         if (draft.usesPlace) {
             when {
                 draft.isFindingPlace -> Text(stringResource(R.string.editor_finding_place))
@@ -338,7 +340,6 @@ private fun PlaceCondition(draft: RuleDraft, hasLocationPermission: Boolean, act
                     )
                 }
             }
-            SmallNote(stringResource(R.string.editor_location_privacy))
         }
     }
 }

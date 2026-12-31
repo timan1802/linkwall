@@ -102,4 +102,6 @@
     <string name="error_location_permission">To use place rules, allow precise location.</string>
     <string name="error_no_location">Couldn\'t find your location. Check that location is turned on.</string>
     <string name="error_no_address">Couldn\'t find that address. Try a full street address.</string>
+
+    <string name="privacy_policy">Privacy policy</string>
 </resources>

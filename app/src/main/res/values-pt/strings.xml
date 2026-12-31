@@ -102,4 +102,6 @@
     <string name="error_location_permission">Para usar regras de local, permita a localização exata.</string>
     <string name="error_no_location">Não foi possível encontrar sua localização. Verifique se a localização está ativada.</string>
     <string name="error_no_address">Endereço não encontrado. Tente o endereço completo.</string>
+
+    <string name="privacy_policy">Política de Privacidade</string>
 </resources>

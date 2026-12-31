@@ -102,4 +102,6 @@
     <string name="error_location_permission">Erlaube für Ortsregeln den genauen Standort.</string>
     <string name="error_no_location">Dein Standort wurde nicht gefunden. Prüfe, ob der Standort eingeschaltet ist.</string>
     <string name="error_no_address">Diese Adresse wurde nicht gefunden. Versuche es mit der vollständigen Adresse.</string>
+
+    <string name="privacy_policy">Datenschutzerklärung</string>
 </resources>

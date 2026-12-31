@@ -102,4 +102,6 @@
     <string name="error_location_permission">Para usar reglas de lugar, permite la ubicación precisa.</string>
     <string name="error_no_location">No se encontró tu ubicación. Comprueba que la ubicación esté activada.</string>
     <string name="error_no_address">No se encontró esa dirección. Prueba con la dirección completa.</string>
+
+    <string name="privacy_policy">Política de privacidad</string>
 </resources>

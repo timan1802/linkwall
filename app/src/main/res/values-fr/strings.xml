@@ -102,4 +102,6 @@
     <string name="error_location_permission">Pour utiliser les règles de lieu, autorisez la position exacte.</string>
     <string name="error_no_location">Position introuvable. Vérifiez que la localisation est activée.</string>
     <string name="error_no_address">Adresse introuvable. Essayez avec l\'adresse complète.</string>
+
+    <string name="privacy_policy">Règles de confidentialité</string>
 </resources>
