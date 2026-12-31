@@ -1,0 +1,29 @@
+LinkWallpaper: Video-Wallpaper
+Eigene Videos als Live-Hintergrund, passend zu Uhrzeit und Ort.
+
+Wähle ein Video auf deinem Handy, und schon ist es dein Hintergrundbild. So siehst du das Lachen deines Kindes, das Meer aus dem letzten Urlaub oder dein Haustier jedes Mal, wenn du das Display einschaltest.
+
+■ In wenigen Schritten eingerichtet
+Wähle ein Video in der App oder tippe in der Galerie auf „Teilen“ und dann auf LinkWallpaper. Lege danach fest, ob es auf dem Startbildschirm, dem Sperrbildschirm oder beiden läuft.
+
+■ Zwei Bildschirme, zwei Videos
+Die Familie auf dem Sperrbildschirm, eine ruhige Landschaft auf dem Startbildschirm. Ohne Video siehst du den Standardhintergrund deines Handys.
+
+■ Wechselt mit der Uhrzeit
+Lege Tage und Zeiten fest, zum Beispiel etwas Ruhiges am Vormittag und deinen Lieblingsclip nach Feierabend. Der Wechsel passiert von selbst.
+
+■ Wechselt mit dem Ort
+Manche Videos laufen nur zu Hause, im Büro oder in der Schule. Zeit und Ort lassen sich in einer Regel verbinden.
+
+■ Sehen, was gerade läuft
+Die App zeigt, welche Regel aktiv ist und was danach wieder erscheint.
+
+■ Videos und Standort bleiben auf dem Handy
+Es gibt keine Anmeldung und keine Werbung. Videos werden auf deinem Handy gespeichert und nie an den Entwickler gesendet. Die Standortberechtigung ist nur für Ortsregeln nötig, und dein Standort wird nur auf dem Handy verglichen. Wenn du einen Ort per Adresse suchst, geht der eingegebene Text an den Adressdienst deines Handys.
+
+■ Gut zu wissen
+· Erfordert Android 8.0 oder höher.
+· Hintergründe laufen ohne Ton.
+· Auf manchen Handys lassen sich Start- und Sperrbildschirm nicht getrennt einstellen.
+
+Kontakt: hellotoday.dev@gmail.com

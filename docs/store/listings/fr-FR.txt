@@ -1,0 +1,29 @@
+LinkWallpaper : fond vidéo
+Vos vidéos en fond d'écran animé, selon l'heure et le lieu.
+
+Choisissez une vidéo sur votre téléphone et elle devient votre fond d'écran. Le rire de votre enfant, la mer de vos vacances ou votre animal vous accueillent chaque fois que vous allumez l'écran.
+
+■ Prêt en quelques gestes
+Choisissez une vidéo dans l'appli, ou touchez Partager dans la galerie puis LinkWallpaper. Décidez ensuite où l'utiliser : écran d'accueil, écran de verrouillage ou les deux.
+
+■ Une vidéo différente sur chaque écran
+La famille sur l'écran de verrouillage, un paysage paisible sur l'écran d'accueil. Sans vidéo, l'écran affiche le fond par défaut du téléphone.
+
+■ Change avec l'heure
+Définissez des jours et des horaires, par exemple une image calme le matin et votre séquence préférée après le travail. Le changement est automatique.
+
+■ Change avec le lieu
+Certaines vidéos peuvent s'afficher seulement chez vous, au bureau ou à l'école. Vous pouvez aussi combiner l'heure et le lieu.
+
+■ Voyez ce qui s'affiche et pourquoi
+L'appli indique la règle active et ce qui reviendra quand elle se terminera.
+
+■ Vos vidéos et votre position restent sur le téléphone
+Il n'y a ni inscription ni publicité. Les vidéos sont enregistrées sur votre téléphone et ne sont jamais envoyées au développeur. L'autorisation de localisation ne sert qu'aux règles de lieu, et votre position est comparée uniquement sur le téléphone. Si vous cherchez un lieu par adresse, le texte saisi est envoyé au service d'adresses de votre téléphone.
+
+■ Bon à savoir
+· Nécessite Android 8.0 ou version ultérieure.
+· Les fonds d'écran sont lus sans le son.
+· Certains téléphones ne permettent pas de régler séparément les deux écrans.
+
+Contact : hellotoday.dev@gmail.com

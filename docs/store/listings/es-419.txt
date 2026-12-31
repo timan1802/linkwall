@@ -1,0 +1,29 @@
+LinkWallpaper: fondo de video
+Usa tus videos como fondo animado y cámbialos según la hora y el lugar.
+
+Elige un video de tu teléfono y se convertirá en tu fondo de pantalla. La risa de tu hijo, el mar de tus vacaciones o tu mascota estarán ahí cada vez que enciendas la pantalla.
+
+■ Listo en pocos toques
+Elige un video en la app, o toca Compartir en la galería y selecciona LinkWallpaper. Después decide dónde usarlo: pantalla de inicio, de bloqueo o ambas.
+
+■ Un video distinto en cada pantalla
+Pon a tu familia en la pantalla de bloqueo y un paisaje tranquilo en la de inicio. Si una pantalla no tiene video, se ve el fondo predeterminado del teléfono.
+
+■ Cambia con la hora
+Define días y horarios, por ejemplo algo sereno por la mañana y tu clip favorito después del trabajo. El cambio es automático.
+
+■ Cambia con el lugar
+Crea videos que solo aparezcan en casa, en la oficina o en la escuela. También puedes combinar hora y lugar.
+
+■ Mira qué se muestra y por qué
+La app indica qué regla está activa y qué volverá cuando termine.
+
+■ Tus videos y tu ubicación se quedan en el teléfono
+No hay registro ni anuncios. Los videos se guardan en tu teléfono y nunca se envían al desarrollador. El permiso de ubicación solo hace falta para las reglas de lugar, y tu ubicación se compara solo en el teléfono. Si buscas un lugar por dirección, ese texto se envía al servicio de direcciones de tu teléfono.
+
+■ Ten en cuenta
+· Requiere Android 8.0 o posterior.
+· Los fondos se reproducen sin sonido.
+· Algunos teléfonos no permiten configurar por separado las dos pantallas.
+
+Contacto: hellotoday.dev@gmail.com

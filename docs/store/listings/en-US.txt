@@ -1,0 +1,29 @@
+LinkWallpaper: Video Wallpaper
+Set your own videos as live wallpaper, and change them by time and place.
+
+Pick a video on your phone and it becomes your wallpaper. See your child's laugh, the sea from your last trip or your pet's best moments every time you turn on the screen.
+
+■ From choosing to done in a few taps
+Choose a video in the app, or tap Share in your gallery and pick LinkWallpaper. Then decide where to use it: home screen, lock screen or both.
+
+■ A different video on each screen
+Keep family on the lock screen and a calm view on the home screen. A screen without a video shows your phone's default wallpaper.
+
+■ Changes with the time
+Set days and hours, such as something quiet on weekday mornings and a favorite clip after work. The background switches on its own.
+
+■ Changes with the place
+Create videos that play only at home, at the office or at school. You can combine time and place in one rule.
+
+■ See what's playing and why
+The app shows what is on each screen now, which rule is active and what comes back when the rule ends.
+
+■ Your videos and location stay on your phone
+There is no sign-up and there are no ads. Videos are saved on your phone and never sent to the developer. Location permission is needed only for place rules, and your location is compared only on your phone. If you search for a place by address, that text goes to your phone's address search service.
+
+■ Good to know
+· Requires Android 8.0 or later.
+· Wallpapers play without sound.
+· Some phones don't let you set the home and lock screens separately.
+
+Contact: hellotoday.dev@gmail.com

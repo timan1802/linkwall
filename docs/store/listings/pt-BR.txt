@@ -1,0 +1,29 @@
+LinkWallpaper: vídeo de fundo
+Use seus vídeos como papel de parede animado e mude por horário e local.
+
+Escolha um vídeo do celular e ele vira o seu papel de parede. O riso do seu filho, o mar das férias ou o seu pet aparecem sempre que você liga a tela.
+
+■ Pronto em poucos toques
+Escolha um vídeo no app, ou toque em Compartilhar na galeria e selecione o LinkWallpaper. Depois decida onde usar: tela inicial, tela de bloqueio ou as duas.
+
+■ Um vídeo diferente em cada tela
+Deixe a família na tela de bloqueio e uma paisagem tranquila na tela inicial. Sem vídeo, a tela mostra o fundo padrão do celular.
+
+■ Muda com o horário
+Defina dias e horários, como algo calmo pela manhã e seu clipe favorito depois do trabalho. A troca é automática.
+
+■ Muda com o local
+Crie vídeos que só aparecem em casa, no escritório ou na escola. Também dá para combinar horário e local.
+
+■ Veja o que está passando e por quê
+O app mostra qual regra está ativa e o que volta quando ela termina.
+
+■ Seus vídeos e sua localização ficam no celular
+Não há cadastro nem anúncios. Os vídeos são salvos no celular e nunca são enviados ao desenvolvedor. A permissão de localização só é necessária para regras de local, e a comparação é feita apenas no celular. Se você buscar um local pelo endereço, o texto digitado é enviado ao serviço de endereços do celular.
+
+■ Bom saber
+· Requer Android 8.0 ou superior.
+· Os vídeos passam sem som.
+· Alguns celulares não permitem configurar as duas telas separadamente.
+
+Contato: hellotoday.dev@gmail.com
