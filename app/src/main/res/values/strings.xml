@@ -18,7 +18,13 @@
     <string name="screens_inactive_note">링크월을 다시 켜면 위 모습대로 나와요.</string>
     <string name="screens_reactivate">링크월 다시 켜기</string>
     <string name="screens_guide">휴대폰에 있는 영상을 고르면 배경화면과 잠금화면으로 쓸 수 있어요. 갤러리에서 공유를 누르고 링크월을 골라도 됩니다.</string>
-    <string name="screens_rules_note">지금 나오는 화면이에요. 시간과 장소가 맞으면 조건에 정한 영상으로 바뀌어요.</string>
+    <string name="screens_now_title">지금 나오는 화면</string>
+    <string name="screens_rule_on">조건 적용 중</string>
+    <string name="screens_rule_on_slot">%1$s에 조건 적용 중</string>
+    <string name="screens_show_rule">조건 보기</string>
+    <string name="screens_usual_title">평소 화면</string>
+    <string name="screens_usual_note">조건에 맞지 않을 때 나와요.</string>
+    <string name="screens_change_usual">평소 영상 바꾸기</string>
 
     <string name="video_pick">휴대폰에서 영상 고르기</string>
     <string name="video_label">영상</string>
@@ -36,6 +42,7 @@
     <string name="apply_home">배경화면</string>
     <string name="apply_lock">잠금화면</string>
     <string name="apply_done">적용했어요</string>
+    <string name="apply_done_later">평소 영상으로 정했어요. 조건이 적용 중인 화면은 조건이 끝나면 바뀌어요.</string>
     <string name="apply_in_use">지금 쓰는 곳: %1$s</string>
     <string name="stop_using">기본 배경으로 되돌리기</string>
     <string name="stop_using_done">휴대폰 기본 배경으로 되돌렸어요</string>

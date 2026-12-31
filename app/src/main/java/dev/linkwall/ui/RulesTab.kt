@@ -30,6 +30,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import dev.linkwall.R
+import dev.linkwall.condition.Place
 import dev.linkwall.condition.PlayRule
 import dev.linkwall.condition.TimeWindow
 import dev.linkwall.video.SavedVideo
@@ -110,12 +111,7 @@ private fun RuleCard(
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 rule.time?.let { ConditionLine(R.drawable.ic_rules, timeSummary(it)) }
-                rule.place?.let {
-                    ConditionLine(
-                        R.drawable.ic_place,
-                        stringResource(R.string.rule_place_summary, it.label, it.radiusMeters),
-                    )
-                }
+                rule.place?.let { ConditionLine(R.drawable.ic_place, placeSummary(it)) }
                 SecondaryText(targetName(rule.target))
                 if (isPlaying) {
                     Text(
@@ -157,10 +153,16 @@ private fun ConditionLine(@DrawableRes icon: Int, text: String) {
     }
 }
 
+/** 시간과 장소를 한 줄로 줄여 쓴 것. */
 @Composable
-private fun SecondaryText(text: String) {
-    Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-}
+fun ruleSummary(rule: PlayRule): String = listOfNotNull(
+    rule.time?.let { timeSummary(it) },
+    rule.place?.let { placeSummary(it) },
+).joinToString(" · ")
+
+@Composable
+private fun placeSummary(place: Place): String =
+    stringResource(R.string.rule_place_summary, place.label, place.radiusMeters)
 
 @Composable
 private fun timeSummary(time: TimeWindow): String {

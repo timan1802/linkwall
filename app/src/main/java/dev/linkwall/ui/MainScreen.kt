@@ -95,6 +95,7 @@ fun MainScreen(viewModel: MainViewModel, onOpenSystemConfirmation: () -> Unit) {
                             hasRules = rules.isNotEmpty(),
                             loadDefaultWallpaper = viewModel::defaultWallpaper,
                             onOpenVideo = viewModel::select,
+                            onOpenRule = viewModel::editRule,
                             onChooseVideo = { viewModel.openTab(MainTab.VIDEOS) },
                             onReactivate = viewModel::reactivate,
                             modifier = tabModifier,
