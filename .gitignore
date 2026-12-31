@@ -4,4 +4,5 @@ build/
 .idea/
 local.properties
 keystore.properties
+github-keystore.properties
 *.jks

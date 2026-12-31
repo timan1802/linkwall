@@ -1,7 +1,18 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+}
+
+/**
+ * GitHub 에 올리는 APK 의 서명 정보. 프로젝트 루트의 github-keystore.properties(git 제외)에서 읽는다.
+ * 파일이 없으면 릴리스는 서명 없이 빌드된다.
+ */
+val keystorePropertiesFile: File = rootProject.file("github-keystore.properties")
+val keystoreProperties = Properties().apply {
+    if (keystorePropertiesFile.exists()) keystorePropertiesFile.reader(Charsets.UTF_8).use { load(it) }
 }
 
 android {
@@ -14,6 +25,22 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
+    }
+
+    signingConfigs {
+        if (keystorePropertiesFile.exists()) {
+            create("github") {
+                storeFile = rootProject.file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+            }
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.findByName("github")
+        }
     }
 
     // yt-dlp 실행 환경(Python)이 ABI 마다 들어 있어, APK 를 나눠 크기를 줄인다.

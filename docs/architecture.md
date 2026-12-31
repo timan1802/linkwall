@@ -23,3 +23,7 @@
 ```
 
 APK 는 CPU 종류별로 `app/build/outputs/apk/debug/` 에 생긴다. 요즘 휴대폰은 `app-arm64-v8a-debug.apk` 를 쓴다.
+
+JDK 21과 Android SDK 가 필요하다. USB 디버깅을 켠 휴대폰을 연결했다면 `./gradlew installDebug` 로 바로 설치할 수 있다.
+
+GitHub 에 올리는 APK 는 `./gradlew assembleRelease` 로 만든다. 서명 정보는 프로젝트 루트의 `github-keystore.properties`(git 제외)에서 읽고, 파일이 없으면 서명 없이 빌드된다.
